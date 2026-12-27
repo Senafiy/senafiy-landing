@@ -1,0 +1,106 @@
+/* Senafiy type system (UX-06 §4). Two families per language:
+   Arabic  — Readex Pro (display, headings) + IBM Plex Sans Arabic (text, UI, data; on screens its Arabic cut, "Senafiy Arabic Text")
+   English — Readex Pro (display, headings) + IBM Plex Sans        (text, UI, data)
+   All three: SIL Open Font License 1.1 (licences in ./fonts). Self-host; do not load from a third-party CDN (SEC/D230 privacy line). */
+
+/* 49 part 6 (UX-06 §9.4, the first screen readable within 2.5 s on 4G; built by
+   assets/tools/build-web-fonts.py, D775-D777): each face in parts by
+   character range, so a page downloads only the parts its words use. IBM Plex Sans: IBM's own split
+   files (@ibm/plex-sans 2.0.0, fonts/split/woff2), unmodified - the 'Plex' name is reserved, so we do
+   not cut it ourselves; four weights, each in four ranges (IBM's). Readex Pro (reserved name
+   "RevReading Lexend", not ours to use) cut into basic Latin, the rest of Latin-1, extended Latin and Arabic from its .ttf,
+   with its unused HEXP axis fixed at its default 0 (every outline identical, checked glyph by glyph);
+   weight stays variable. */
+@font-face { font-family: "Readex Pro"; src: url("fonts/ReadexPro-Basic[wght].woff2") format("woff2-variations"); font-weight: 200 700; font-display: swap; unicode-range: U+0000-007F, U+00A0, U+2013-2014, U+2018-2019, U+201C-201D, U+2026; }
+@font-face { font-family: "Readex Pro"; src: url("fonts/ReadexPro-Latin[wght].woff2") format("woff2-variations"); font-weight: 200 700; font-display: swap; unicode-range: U+00A1-00FF, U+0131, U+0152-0153, U+02C6-02DC, U+2000-2012, U+2015-2017, U+201A-201B, U+201E-2025, U+2027-206F, U+20AC, U+2122, U+2190-21FF, U+2212, U+FB01-FB02; }
+@font-face { font-family: "Readex Pro"; src: url("fonts/ReadexPro-LatinExt[wght].woff2") format("woff2-variations"); font-weight: 200 700; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-024F, U+0259, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2100-2121, U+2123-214F; }
+@font-face { font-family: "Readex Pro"; src: url("fonts/ReadexPro-Arabic[wght].woff2") format("woff2-variations"); font-weight: 200 700; font-display: swap; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Regular-Latin1.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+FB01-FB02; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Regular-Latin2.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-0101, U+0104-0130, U+0132-0151, U+0154-017F, U+018F, U+0192, U+01A0-01A1, U+01AF-01B0, U+01FA-01FF, U+0218-021B, U+0237, U+0259, U+1E80-1E85, U+1E9E, U+20A1, U+20A4, U+20A6, U+20A8-20AA, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Regular-Latin3.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0102-0103, U+01CD-01DC, U+1E0C-1E0D, U+1E12-1E13, U+1E24-1E25, U+1E36-1E37, U+1E3C-1E3D, U+1E40-1E47, U+1E4A-1E4B, U+1E62-1E63, U+1E6C-1E6D, U+1E70-1E71, U+1E92-1E93, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Regular-Pi.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0E3F, U+2000-200D, U+2010-2012, U+2015-2016, U+2028-2029, U+202F, U+2032-2033, U+203C-203E, U+2042, U+2047-2049, U+2051, U+2053, U+2056, U+2058-205B, U+205D-205E, U+2070, U+2074-2079, U+2080-2089, U+20BC, U+20BE, U+20C0-20C1, U+20C3-20C4, U+2113, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2215, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+2E3A-2E3B, U+ECE0, U+EFCC, U+FEFF, U+FFFD; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Medium-Latin1.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+FB01-FB02; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Medium-Latin2.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0100-0101, U+0104-0130, U+0132-0151, U+0154-017F, U+018F, U+0192, U+01A0-01A1, U+01AF-01B0, U+01FA-01FF, U+0218-021B, U+0237, U+0259, U+1E80-1E85, U+1E9E, U+20A1, U+20A4, U+20A6, U+20A8-20AA, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Medium-Latin3.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0102-0103, U+01CD-01DC, U+1E0C-1E0D, U+1E12-1E13, U+1E24-1E25, U+1E36-1E37, U+1E3C-1E3D, U+1E40-1E47, U+1E4A-1E4B, U+1E62-1E63, U+1E6C-1E6D, U+1E70-1E71, U+1E92-1E93, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Medium-Pi.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0E3F, U+2000-200D, U+2010-2012, U+2015-2016, U+2028-2029, U+202F, U+2032-2033, U+203C-203E, U+2042, U+2047-2049, U+2051, U+2053, U+2056, U+2058-205B, U+205D-205E, U+2070, U+2074-2079, U+2080-2089, U+20BC, U+20BE, U+20C0-20C1, U+20C3-20C4, U+2113, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2215, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+2E3A-2E3B, U+ECE0, U+EFCC, U+FEFF, U+FFFD; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-SemiBold-Latin1.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+FB01-FB02; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-SemiBold-Latin2.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0100-0101, U+0104-0130, U+0132-0151, U+0154-017F, U+018F, U+0192, U+01A0-01A1, U+01AF-01B0, U+01FA-01FF, U+0218-021B, U+0237, U+0259, U+1E80-1E85, U+1E9E, U+20A1, U+20A4, U+20A6, U+20A8-20AA, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-SemiBold-Latin3.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0102-0103, U+01CD-01DC, U+1E0C-1E0D, U+1E12-1E13, U+1E24-1E25, U+1E36-1E37, U+1E3C-1E3D, U+1E40-1E47, U+1E4A-1E4B, U+1E62-1E63, U+1E6C-1E6D, U+1E70-1E71, U+1E92-1E93, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-SemiBold-Pi.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0E3F, U+2000-200D, U+2010-2012, U+2015-2016, U+2028-2029, U+202F, U+2032-2033, U+203C-203E, U+2042, U+2047-2049, U+2051, U+2053, U+2056, U+2058-205B, U+205D-205E, U+2070, U+2074-2079, U+2080-2089, U+20BC, U+20BE, U+20C0-20C1, U+20C3-20C4, U+2113, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2215, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+2E3A-2E3B, U+ECE0, U+EFCC, U+FEFF, U+FFFD; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Bold-Latin1.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+FB01-FB02; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Bold-Latin2.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0100-0101, U+0104-0130, U+0132-0151, U+0154-017F, U+018F, U+0192, U+01A0-01A1, U+01AF-01B0, U+01FA-01FF, U+0218-021B, U+0237, U+0259, U+1E80-1E85, U+1E9E, U+20A1, U+20A4, U+20A6, U+20A8-20AA, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Bold-Latin3.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0102-0103, U+01CD-01DC, U+1E0C-1E0D, U+1E12-1E13, U+1E24-1E25, U+1E36-1E37, U+1E3C-1E3D, U+1E40-1E47, U+1E4A-1E4B, U+1E62-1E63, U+1E6C-1E6D, U+1E70-1E71, U+1E92-1E93, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: "IBM Plex Sans"; src: url("fonts/IBMPlexSans-Bold-Pi.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0E3F, U+2000-200D, U+2010-2012, U+2015-2016, U+2028-2029, U+202F, U+2032-2033, U+203C-203E, U+2042, U+2047-2049, U+2051, U+2053, U+2056, U+2058-205B, U+205D-205E, U+2070, U+2074-2079, U+2080-2089, U+20BC, U+20BE, U+20C0-20C1, U+20C3-20C4, U+2113, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2215, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+2E3A-2E3B, U+ECE0, U+EFCC, U+FEFF, U+FFFD; }
+/* IBM Plex Sans Arabic on screens: IBM publishes it whole only (about 73 KB a weight, half of it Latin
+   that IBM Plex Sans already draws). Cut to the Arabic letters, digits and punctuation Arabic text uses it is about 37 KB, the rest of
+   its Arabic (other languages' letters, presentation forms) in a second file fetched only when needed; a cut is a Modified
+   Version under OFL 1.1, which may not carry the reserved name "Plex", so the cut files are named
+   "Senafiy Arabic Text" (D776). Same outlines; IBM's copyright and the OFL travel with them
+   (OFL-IBMPlexSansArabic.txt). Print and PDF keep the complete .ttf under its own name. */
+@font-face { font-family: "Senafiy Arabic Text"; src: url("fonts/SenafiyArabicText-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0020-0040, U+005B-0060, U+007B-007E, U+00A0-00BF, U+00D7, U+00F7, U+0600-06FF, U+200C-200F, U+2010-2027, U+2030-205E, U+FDF2, U+FDFC; }
+@font-face { font-family: "Senafiy Arabic Text"; src: url("fonts/SenafiyArabicText-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0020-0040, U+005B-0060, U+007B-007E, U+00A0-00BF, U+00D7, U+00F7, U+0600-06FF, U+200C-200F, U+2010-2027, U+2030-205E, U+FDF2, U+FDFC; }
+@font-face { font-family: "Senafiy Arabic Text"; src: url("fonts/SenafiyArabicText-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0020-0040, U+005B-0060, U+007B-007E, U+00A0-00BF, U+00D7, U+00F7, U+0600-06FF, U+200C-200F, U+2010-2027, U+2030-205E, U+FDF2, U+FDFC; }
+@font-face { font-family: "Senafiy Arabic Text"; src: url("fonts/SenafiyArabicText-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0020-0040, U+005B-0060, U+007B-007E, U+00A0-00BF, U+00D7, U+00F7, U+0600-06FF, U+200C-200F, U+2010-2027, U+2030-205E, U+FDF2, U+FDFC; }
+@font-face { font-family: "Senafiy Arabic Text"; src: url("fonts/SenafiyArabicTextExt-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0750-077F, U+0870-08FF, U+FB50-FDF1, U+FDF3-FDFB, U+FDFD-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Senafiy Arabic Text"; src: url("fonts/SenafiyArabicTextExt-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; unicode-range: U+0750-077F, U+0870-08FF, U+FB50-FDF1, U+FDF3-FDFB, U+FDFD-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Senafiy Arabic Text"; src: url("fonts/SenafiyArabicTextExt-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; unicode-range: U+0750-077F, U+0870-08FF, U+FB50-FDF1, U+FDF3-FDFB, U+FDFD-FDFF, U+FE70-FEFF; }
+@font-face { font-family: "Senafiy Arabic Text"; src: url("fonts/SenafiyArabicTextExt-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0750-077F, U+0870-08FF, U+FB50-FDF1, U+FDF3-FDFB, U+FDFD-FDFF, U+FE70-FEFF; }
+
+/* Saudi riyal sign (U+20C1). A symbol font, not a third typeface: unicode-range limits it to the one glyph.
+   Community font by Emran Alhaddad, OFL 1.1; its glyph matches SAMA's own SVG on 99.77% of pixels (UX-06 §5.5, O-7, checked 49 part 6). */
+@font-face { font-family: "Saudi Riyal"; src: url("fonts/SaudiRiyal-Regular.woff2") format("woff2"); font-weight: 100 500; unicode-range: U+20C1; font-display: block; }
+@font-face { font-family: "Saudi Riyal"; src: url("fonts/SaudiRiyal-Bold.woff2") format("woff2"); font-weight: 600 900; unicode-range: U+20C1; font-display: block; }
+
+/* An amount: the sign always LEFT of the number with a space, in both languages (SAMA rule 1 and 2).
+   Markup: <span class="sn-amount" dir="ltr"><span class="sn-riyal" aria-label="ريال سعودي">&#x20C1;</span> 1,159.50</span> */
+.sn-amount { direction: ltr; unicode-bidi: isolate; font-variant-numeric: tabular-nums lining-nums; white-space: nowrap; }
+.sn-riyal { font-family: "Saudi Riyal", var(--sn-font-text); font-weight: inherit; font-style: normal; }
+
+html { font-family: var(--sn-font-text); color: var(--sn-text); font-size: 16px; line-height: 1.6; -webkit-text-size-adjust: 100%; }
+html:lang(ar) { font-family: var(--sn-font-text-ar); line-height: 1.8; }
+/* Arabic is never letter-spaced, never italicised, never set in all-caps-equivalent styles */
+:lang(ar) * { letter-spacing: 0 !important; font-style: normal; }
+
+.sn-display, .sn-h1, .sn-h2, .sn-h3 { font-family: var(--sn-font-display); color: var(--sn-text-heading); margin: 0; text-wrap: balance; }
+.sn-display { font-size: clamp(40px, 5vw, 56px); font-weight: 600; line-height: 1.15; letter-spacing: -0.01em; }
+.sn-h1 { font-size: clamp(32px, 4vw, 40px); font-weight: 600; line-height: 1.2; }
+.sn-h2 { font-size: clamp(26px, 3vw, 32px); font-weight: 600; line-height: 1.25; }
+.sn-h3 { font-size: clamp(21px, 2.2vw, 24px); font-weight: 500; line-height: 1.3; }
+:lang(ar) :is(.sn-display) { line-height: 1.35; }
+:lang(ar) :is(.sn-h1, .sn-h2, .sn-h3) { line-height: 1.45; }
+.sn-h4 { font: 600 clamp(18px, 2vw, 20px)/1.35 var(--sn-font-text); color: var(--sn-text); margin: 0; }
+.sn-h5 { font: 600 clamp(16px, 1.8vw, 18px)/1.4 var(--sn-font-text); color: var(--sn-text); margin: 0; }
+:lang(ar) :is(.sn-h4, .sn-h5) { font-family: var(--sn-font-text-ar); line-height: 1.6; }
+.sn-body-lg { font-size: clamp(17px, 1.6vw, 18px); line-height: 1.6; }
+.sn-body { font-size: 16px; line-height: 1.6; }
+.sn-body-sm { font-size: 14px; line-height: 1.5; }
+.sn-caption { font-size: 12px; font-weight: 500; line-height: 1.4; color: var(--sn-text-muted); }
+:lang(ar) :is(.sn-body-lg, .sn-body) { line-height: 1.8; }
+:lang(ar) :is(.sn-body-sm, .sn-caption) { line-height: 1.7; }
+.sn-overline:lang(en) { font: 600 12px/1.4 var(--sn-font-text); letter-spacing: .08em; text-transform: uppercase; color: var(--sn-text-muted); }
+.sn-overline:lang(ar) { font: 600 13px/1.6 var(--sn-font-text-ar); color: var(--sn-text-muted); }
+.sn-num, .sn-amount, table td.num { font-variant-numeric: tabular-nums lining-nums; direction: ltr; unicode-bidi: isolate; }
+p, li { max-inline-size: 72ch; }
+:lang(ar) p, :lang(ar) li { max-inline-size: 64ch; }
+
+/* technician app: everything one step larger */
+.sn-app-field { font-size: 18px; }
+.sn-app-field .sn-body { font-size: 18px; }
+.sn-app-field .sn-body-sm { font-size: 16px; }
+
+/* print (system documents) */
+@media print {
+  html { font-size: 10pt; line-height: 1.45; }
+  html:lang(ar) { font-size: 10.5pt; line-height: 1.6; }
+  .sn-doc-title { font: 600 20pt/1.2 var(--sn-font-display); color: var(--sn-navy-700); }
+  .sn-doc-section { font: 500 13pt/1.3 var(--sn-font-display); color: var(--sn-navy-700); }
+  .sn-doc-sub { font-size: 11pt; font-weight: 600; }
+  table { font-size: 9pt; }
+  .sn-doc-meta, .sn-doc-footer { font-size: 7.5pt; color: var(--sn-slate-700); }
+}
+
+/* 49 part 6 (UX-06 §9.4): the switch to the other language is one word in the other script.
+   It is set in the display face, Readex Pro (22 KB for its Arabic part, 21 KB for basic Latin), so an English page does
+   not fetch the Arabic text face for the word «العربية»; measured, that one font held the
+   first screen by about 0.4 s. */
+.sn-lang-switch { font-family: var(--sn-font-display); }

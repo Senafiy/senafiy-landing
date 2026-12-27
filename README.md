@@ -9,13 +9,16 @@ deployment on **Google Sites** via Google Workspace.
 
 ```
 landing-page/
-├── index.html              ← The main landing page (single-file, self-contained)
+├── index.html              ← The main landing page (UX-06 v2.1 bilingual EN/AR)
+├── CNAME                   ← Custom domain: senafiy.com
 ├── server.js               ← Optional backend server (node server.js) auto-saves to Excel
 ├── subscribers.csv         ← Excel/CSV file holding all subscribers (UTF-8 BOM)
 ├── google-sheets-sync.gs   ← Google Apps Script to auto-sync with Google Sheets/Drive
 ├── assets/
-│   ├── favicon.svg         ← Senafiy mark with dark rounded background (for browser tab)
-│   └── senafiy-wordmark.svg
+│   ├── favicon.ico / .svg  ← Official app icons (D647)
+│   ├── apple-touch-icon-180.png, icon-192.png, icon-512.png
+│   ├── og-image.png        ← Official Open Graph preview (1200×630)
+│   └── brand/              ← Synced UX-06 tokens, self-hosted WOFF2 fonts, SVG logos, Sadu/weave patterns, Sami & Salem, icon sprite
 ├── robots.txt              ← SEO: crawler instructions
 ├── sitemap.xml             ← SEO: sitemap for search engines
 └── README.md               ← This file
@@ -29,14 +32,13 @@ landing-page/
 |---|---|
 | **SEO-optimised** | Title ("Senafiy - coming soon \| سنافي - قريباً"), meta description, keywords, Open Graph, Twitter Card, JSON-LD structured data, canonical URL, robots.txt, sitemap.xml |
 | **Favicon** | SVG favicon with Senafiy mark on dark rounded-rect background; references for PNG fallbacks |
-| **Countdown timer** | Live countdown to the launch date (1 January 2027) |
+| **Countdown timer** | Live countdown to the launch date (31 January 2027) |
 | **Visitor counter** | Animated counter displayed on the page; localStorage-based for the demo, replaceable with a server-side API |
 | **Bilingual** | English default with one-click toggle to Arabic (RTL layout included) |
-| **Notification form** | Email capture "Notify Me" form; stores in localStorage for demo; connect to Mailchimp/ConvertKit/Google Sheets in production |
+| **Notification form** | Email capture "Notify Me" form; syncs privately to Google Sheets / Drive (`google-sheets-sync.gs`) or local `/api/subscribe` |
 | **Social links** | WhatsApp Business, LinkedIn, X, YouTube, TikTok, Snapchat — all with branded icons |
 | **Responsive** | Mobile-first design, works on all screen sizes |
-| **Animated** | Subtle grid background, floating particles, fade-in animations |
-| **Brand-consistent** | Uses Senafiy's official colours (#144976, #8FB8DE, #5A707D, #B8C6CF) |
+| **Brand-consistent** | Follows Senafiy UX-06 v2.1: Najd Navy `#144976`, Tuwaiq Slate `#5A707D`, Night `#0E2236` weave hero with 24px Najdi chamfer & Sami/Salem, single Saffron `#D69A2D` CTA, self-hosted Readex Pro + IBM Plex Sans / Senafiy Arabic Text fonts, and Sadu footer band |
 
 ---
 
@@ -46,15 +48,15 @@ Open `index.html` and adjust:
 
 1. **Launch date** — line with `const LAUNCH_DATE`:
    ```js
-   const LAUNCH_DATE = new Date('2027-01-01T00:00:00+03:00');
+   const LAUNCH_DATE = new Date('2027-01-31T00:00:00+03:00');
    ```
 
 2. **Social media URLs** — update the `href` values in the social links section
    if your handles differ from `senafiy`.
 
-3. **OG Image** — create a 1200×630 image and update:
+3. **OG Image** — uses the official `assets/og-image.png` (1200×630):
    ```html
-   <meta property="og:image" content="https://senafiy.com/og-image.png">
+   <meta property="og:image" content="https://senafiy.com/assets/og-image.png">
    ```
 
 ---

@@ -2,27 +2,27 @@
 <html lang="en" dir="ltr">
 <head>
   <!-- ═══════════════════════════════════════════════════════════════════
-       Senafiy — Coming Soon Landing Page
-       For deployment on Google Sites (embed as full-page HTML)
+       Senafiy — Coming Soon Landing Page (UX-06 v2.1 Unified Brand Identity)
        Domain: senafiy.com | Contact: ops@senafiy.com
        ═══════════════════════════════════════════════════════════════════ -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#144976">
 
   <!-- ─── SEO Meta Tags ─── -->
   <title>Senafiy - coming soon | سنافي - قريباً</title>
-  <meta name="description" content="Senafiy is a B2B operations platform for facility maintenance in Saudi Arabia. Execute work without a main contractor, and prove the saving. Launching soon.">
-  <meta name="keywords" content="Senafiy, facility maintenance, operations platform, B2B, Saudi Arabia, property management, work orders, vendor management, building maintenance, سنافي, صيانة المنشآت, إدارة العمليات">
+  <meta name="description" content="Senafiy is a B2B operations platform for facility maintenance and multi-trade works in Saudi Arabia. Run work without a main contractor. The site is under construction.">
+  <meta name="keywords" content="Senafiy, facility maintenance, multi-trade works, operations platform, B2B, Saudi Arabia, Riyadh, property operations, work orders, vendor management, سنافي, صيانة المرافق, إدارة العمليات, من البعثرة إلى النظام">
   <meta name="author" content="Senafiy">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://senafiy.com/">
 
-  <!-- ─── Open Graph (Facebook, LinkedIn) ─── -->
+  <!-- ─── Open Graph (Facebook, LinkedIn, WhatsApp) ─── -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://senafiy.com/">
   <meta property="og:title" content="Senafiy - coming soon | سنافي - قريباً">
-  <meta property="og:description" content="Execute facility maintenance work without a main contractor, and prove the saving. A B2B platform built for Saudi Arabia. Launching soon.">
-  <meta property="og:image" content="https://senafiy.com/og-image.png">
+  <meta property="og:description" content="From scattered to sorted. Run facility maintenance and multi-trade works in Saudi Arabia without a main contractor.">
+  <meta property="og:image" content="https://senafiy.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="en_US">
@@ -33,14 +33,22 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@senafiy">
   <meta name="twitter:title" content="Senafiy - coming soon | سنافي - قريباً">
-  <meta name="twitter:description" content="Execute facility maintenance work without a main contractor, and prove the saving. Launching soon.">
-  <meta name="twitter:image" content="https://senafiy.com/og-image.png">
+  <meta name="twitter:description" content="From scattered to sorted. Run facility maintenance and multi-trade works in Saudi Arabia without a main contractor.">
+  <meta name="twitter:image" content="https://senafiy.com/assets/og-image.png">
 
-  <!-- ─── Favicon ─── -->
+  <!-- ─── Official App Icons & Favicon (UX-06 §3.6 / D647) ─── -->
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon-180.png">
+
+  <!-- ─── Self-Hosted Brand Fonts Preload (UX-06 §5.1 / §9.4 — no third-party font CDNs) ─── -->
+  <link rel="preload" href="assets/brand/fonts/IBMPlexSans-Regular-Latin1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/brand/fonts/ReadexPro-Basic[wght].woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- ─── Brand Tokens & Typography (UX-06 §4–§5) ─── -->
+  <link rel="stylesheet" href="assets/brand/tokens.css">
+  <link rel="stylesheet" href="assets/brand/senafiy-type.css">
 
   <!-- ─── Structured Data (JSON-LD) ─── -->
   <script type="application/ld+json">
@@ -48,9 +56,10 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Senafiy",
+    "alternateName": "سنافي",
     "legalName": "شركة لغة الآلة لتقنية المعلومات",
     "url": "https://senafiy.com",
-    "logo": "https://senafiy.com/assets/favicon.svg",
+    "logo": "https://senafiy.com/assets/icon-512.png",
     "description": "B2B operations platform for facility maintenance and fragmented multi-trade works in Saudi Arabia.",
     "email": "ops@senafiy.com",
     "sameAs": [
@@ -63,7 +72,7 @@
     ],
     "foundingLocation": {
       "@type": "Place",
-      "name": "Saudi Arabia"
+      "name": "Riyadh, Saudi Arabia"
     },
     "areaServed": {
       "@type": "Country",
@@ -72,557 +81,631 @@
   }
   </script>
 
-  <!-- ─── Fonts ─── -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
-
   <style>
-    /* ═══════════════════════════════════════════════════════
-       DESIGN SYSTEM — Senafiy Brand
-       Primary:  #144976 (navy)   / #8FB8DE (light blue)
-       Accent:   #5A707D (slate)  / #B8C6CF (mist)
-       ═══════════════════════════════════════════════════════ */
+    /* ═══════════════════════════════════════════════════════════════════
+       Senafiy Landing Page — UX-06 v2.1 Layout & Components
+       - 60% calm light ground (White / Slate 50 / Teen 50)
+       - 30% Najd Navy 700, Tuwaiq Slate & Night brand hero
+       - 10% max: ONE Saffron 500 accent CTA per view (with Navy 900 ink)
+       ═══════════════════════════════════════════════════════════════════ */
     :root {
-      /* Brand colours */
-      --navy:       #144976;
-      --navy-deep:  #0C2E4A;
-      --blue-light: #8FB8DE;
-      --blue-glow:  #5B9BD5;
-      --slate:      #5A707D;
-      --mist:       #B8C6CF;
-      --ice:        #E8F0F8;
-
-      /* Neutrals */
-      --bg-dark:    #0F172A;
-      --bg-card:    #1E293B;
-      --bg-card-hover: #263548;
-      --text-primary:   #F1F5F9;
-      --text-secondary: #94A3B8;
-      --text-muted:     #64748B;
-
-      /* Spacing */
-      --space-xs: 0.5rem;
-      --space-sm: 1rem;
-      --space-md: 1.5rem;
-      --space-lg: 2rem;
-      --space-xl: 3rem;
-      --space-2xl: 5rem;
-
-      /* Typography */
-      --font-en: 'Inter', system-ui, -apple-system, sans-serif;
-      --font-ar: 'Noto Kufi Arabic', 'Inter', system-ui, sans-serif;
+      --gutter: clamp(1rem, 4vw, 3rem);
+      --frame: 80rem;
+      --side: max(var(--gutter), calc((100% - var(--frame)) / 2));
     }
 
     *, *::before, *::after {
-      margin: 0;
-      padding: 0;
       box-sizing: border-box;
     }
 
     html {
       scroll-behavior: smooth;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
     }
 
     body {
-      font-family: var(--font-en);
-      background: var(--bg-dark);
-      color: var(--text-primary);
+      margin: 0;
       min-height: 100vh;
-      overflow-x: hidden;
-      line-height: 1.6;
-    }
-
-    /* ─── Animated Background ─── */
-    .bg-grid {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      background-image:
-        linear-gradient(rgba(20,73,118,0.08) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(20,73,118,0.08) 1px, transparent 1px);
-      background-size: 60px 60px;
-      animation: gridShift 20s linear infinite;
-    }
-
-    @keyframes gridShift {
-      0%   { background-position: 0 0; }
-      100% { background-position: 60px 60px; }
-    }
-
-    .bg-gradient {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      background:
-        radial-gradient(ellipse 80% 60% at 50% -10%, rgba(20,73,118,0.35), transparent 70%),
-        radial-gradient(ellipse 60% 50% at 80% 100%, rgba(90,112,125,0.15), transparent 60%);
-      pointer-events: none;
-    }
-
-    /* ─── Main Layout ─── */
-    .page-wrapper {
-      position: relative;
-      z-index: 1;
       display: flex;
       flex-direction: column;
-      min-height: 100vh;
+      background: var(--sn-bg-subtle);
+      color: var(--sn-text);
     }
 
-    /* ─── Navigation ─── */
-    .nav {
+    a {
+      color: var(--sn-link);
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline: 3px solid var(--sn-focus);
+      outline-offset: 2px;
+    }
+
+    .sn-icon {
+      flex: none;
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    [dir="rtl"] .sn-icon-directional {
+      transform: scaleX(-1);
+    }
+
+    /* ─── Header (UX-06 §3.6, matches apps/site) ─── */
+    .site-header {
       display: flex;
+      flex-wrap: wrap;
+      align-items: center;
       justify-content: space-between;
-      align-items: center;
-      padding: var(--space-md) var(--space-lg);
-      max-width: 1200px;
-      margin: 0 auto;
-      width: 100%;
+      gap: var(--sn-space-3) var(--sn-space-5);
+      padding: var(--sn-space-3) var(--side);
+      min-height: 64px;
+      background: var(--sn-surface);
+      border-bottom: 1px solid var(--sn-border);
     }
 
-    .nav__logo {
-      display: flex;
-      align-items: center;
-      gap: var(--space-sm);
-      text-decoration: none;
-    }
-
-    .nav__logo-mark {
-      width: 40px;
-      height: 40px;
-    }
-
-    .nav__logo-text {
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: var(--text-primary);
-      letter-spacing: -0.5px;
-    }
-
-    .nav__logo-text span {
-      color: var(--blue-light);
-    }
-
-    .nav__lang {
-      display: flex;
-      align-items: center;
-      gap: var(--space-xs);
-      background: var(--bg-card);
-      border: 1px solid rgba(143,184,222,0.15);
-      border-radius: 8px;
-      padding: 6px 14px;
-      color: var(--text-secondary);
-      font-size: 0.85rem;
-      cursor: pointer;
-      transition: all 0.3s ease;
-    }
-
-    .nav__lang:hover {
-      border-color: var(--blue-light);
-      color: var(--blue-light);
-    }
-
-    /* ─── Hero Section ─── */
-    .hero {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: var(--space-xl) var(--space-lg);
-      max-width: 900px;
-      margin: 0 auto;
-      width: 100%;
-    }
-
-    /* Status badge */
-    .hero__badge {
+    .brand-lockup {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: rgba(143,184,222,0.1);
-      border: 1px solid rgba(143,184,222,0.25);
-      border-radius: 50px;
-      padding: 8px 20px;
-      font-size: 0.85rem;
-      color: var(--blue-light);
-      margin-bottom: var(--space-lg);
-      animation: fadeInUp 0.8s ease-out;
+      text-decoration: none;
+      padding: 4px 0; /* Clear space around the mark (UX-06 §3.3) */
     }
 
-    .hero__badge-dot {
-      width: 8px;
-      height: 8px;
-      background: #34D399;
-      border-radius: 50%;
-      animation: pulse 2s ease-in-out infinite;
+    .brand-lockup img {
+      display: block;
+      height: 36px;
+      width: auto;
     }
 
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50%      { opacity: 0.5; transform: scale(0.8); }
-    }
-
-    /* Heading */
-    .hero__title {
-      font-size: clamp(2.2rem, 5.5vw, 3.8rem);
-      font-weight: 800;
-      line-height: 1.15;
-      margin-bottom: var(--space-md);
-      animation: fadeInUp 0.8s ease-out 0.1s both;
-    }
-
-    .hero__title-gradient {
-      background: linear-gradient(135deg, var(--blue-light) 0%, var(--blue-glow) 50%, var(--mist) 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    /* Subtitle */
-    .hero__subtitle {
-      font-size: clamp(1rem, 2.5vw, 1.25rem);
-      color: var(--text-secondary);
-      max-width: 640px;
-      margin-bottom: var(--space-xl);
-      line-height: 1.8;
-      animation: fadeInUp 0.8s ease-out 0.2s both;
-    }
-
-    /* Arabic subtitle */
-    .hero__subtitle-ar {
-      font-family: var(--font-ar);
-      direction: rtl;
-      font-size: clamp(0.95rem, 2.2vw, 1.15rem);
-      color: var(--text-muted);
-      margin-top: var(--space-sm);
-      line-height: 2;
-    }
-
-    /* ─── Countdown Timer ─── */
-    .countdown {
+    .header-actions {
       display: flex;
-      gap: var(--space-md);
-      margin-bottom: var(--space-xl);
-      animation: fadeInUp 0.8s ease-out 0.3s both;
+      align-items: center;
+      gap: var(--sn-space-3);
+    }
+
+    .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: var(--sn-control-md);
+      padding-inline: var(--sn-space-4);
+      background: var(--sn-surface);
+      color: var(--sn-navy-700);
+      border: 1px solid var(--sn-navy-700);
+      border-radius: var(--sn-radius-sm);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background var(--sn-dur-fast) var(--sn-ease), color var(--sn-dur-fast) var(--sn-ease);
+    }
+
+    .lang-btn:hover {
+      background: var(--sn-navy-50);
+    }
+
+    /* ─── Hero Section (Night Weave + 24px Najdi Chamfer + Sami & Salem) ─── */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      align-items: end;
+      gap: var(--sn-space-7);
+      padding: clamp(2rem, 5vw, 4rem) var(--side) 0;
+      background: var(--sn-night-base) url("assets/brand/pattern/weave-field-dark.svg") center / 600px auto;
+      color: var(--sn-base-white);
+      /* Single brand chamfer at bottom inline-end (UX-06 §6, matches apps/site) */
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 24px), calc(100% - 24px) 100%, 0 100%);
+    }
+
+    [dir="rtl"] .hero {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 24px 100%, 0 calc(100% - 24px));
+    }
+
+    .hero-text {
+      align-self: center;
+      padding-bottom: clamp(2.25rem, 5vw, 4rem);
+    }
+
+    .hero-status {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sn-space-2);
+      margin-bottom: var(--sn-space-4);
+      padding: 4px 12px;
+      border-radius: var(--sn-radius-pill);
+      background: rgba(143, 184, 222, 0.14);
+      border: 1px solid rgba(143, 184, 222, 0.35);
+      color: var(--sn-navy-300);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .hero-status__dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--sn-navy-300);
+      flex: none;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-family: var(--sn-font-display);
+      font-weight: 600;
+      font-size: clamp(2.1rem, 1.35rem + 3vw, 3.5rem);
+      line-height: 1.15;
+      color: var(--sn-base-white);
+      text-wrap: balance;
+    }
+
+    :lang(ar) .hero h1 {
+      line-height: 1.35;
+    }
+
+    .hero-other {
+      margin: var(--sn-space-2) 0 0;
+      font-family: var(--sn-font-display);
+      font-weight: 500;
+      font-size: clamp(1.1rem, 0.9rem + 0.7vw, 1.45rem);
+      color: var(--sn-slate-300);
+    }
+
+    .hero-lead {
+      margin: var(--sn-space-4) 0 0;
+      color: var(--sn-slate-100);
+      font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+      line-height: 1.65;
+      max-inline-size: 52ch;
+    }
+
+    :lang(ar) .hero-lead {
+      line-height: 1.85;
+    }
+
+    /* ─── Launch Countdown (Western tabular numerals, Night raised tiles) ─── */
+    .countdown-wrap {
+      margin-top: var(--sn-space-6);
+    }
+
+    .countdown-heading {
+      margin: 0 0 var(--sn-space-2);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--sn-slate-300);
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(68px, 92px));
+      gap: var(--sn-space-3);
+      direction: ltr; /* Western digits and unit order stay crisp */
+    }
+
+    [dir="rtl"] .countdown {
+      justify-content: end;
     }
 
     .countdown__item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      min-width: 80px;
+      background: var(--sn-night-raised);
+      border: 1px solid #2A4560;
+      border-radius: var(--sn-radius-md);
+      padding: var(--sn-space-3) var(--sn-space-2);
+      text-align: center;
     }
 
     .countdown__number {
-      font-size: clamp(2rem, 5vw, 3rem);
-      font-weight: 700;
-      color: var(--blue-light);
-      line-height: 1;
-      font-variant-numeric: tabular-nums;
-      background: var(--bg-card);
-      border: 1px solid rgba(143,184,222,0.15);
-      border-radius: 12px;
-      padding: 16px 20px;
-      min-width: 80px;
-      text-align: center;
-      transition: border-color 0.3s;
-    }
-
-    .countdown__item:hover .countdown__number {
-      border-color: var(--blue-light);
+      font-family: var(--sn-font-display);
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      font-weight: 600;
+      line-height: 1.1;
+      color: var(--sn-base-white);
+      font-variant-numeric: tabular-nums lining-nums;
     }
 
     .countdown__label {
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin-top: 8px;
+      margin-top: 6px;
+      font-size: 12px;
       font-weight: 500;
+      color: var(--sn-navy-300);
     }
 
-    /* ─── Notify Form ─── */
+    /* ─── Notify Form (UX-06 §8 Field + Single Saffron Accent CTA) ─── */
     .notify {
-      animation: fadeInUp 0.8s ease-out 0.4s both;
-      width: 100%;
-      max-width: 520px;
+      margin-top: var(--sn-space-6);
+      max-inline-size: 32rem;
+    }
+
+    .notify__label {
+      display: block;
+      margin-bottom: var(--sn-space-2);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--sn-slate-100);
     }
 
     .notify__form {
       display: flex;
-      gap: 10px;
-      margin-bottom: var(--space-sm);
+      gap: var(--sn-space-2);
     }
 
     .notify__input {
       flex: 1;
-      padding: 14px 20px;
-      background: var(--bg-card);
-      border: 1px solid rgba(143,184,222,0.2);
-      border-radius: 12px;
-      color: var(--text-primary);
-      font-family: var(--font-en);
-      font-size: 0.95rem;
-      outline: none;
-      transition: all 0.3s ease;
+      min-width: 0;
+      height: var(--sn-control-lg);
+      padding-inline: var(--sn-space-3);
+      background: var(--sn-surface);
+      color: var(--sn-text);
+      border: 1px solid var(--sn-border-input);
+      border-radius: var(--sn-radius-sm);
+      font-family: var(--sn-font-text);
+      font-size: 16px;
+      transition: border-color var(--sn-dur-fast) var(--sn-ease), box-shadow var(--sn-dur-fast) var(--sn-ease);
+    }
+
+    :lang(ar) .notify__input {
+      font-family: var(--sn-font-text-ar);
     }
 
     .notify__input::placeholder {
-      color: var(--text-muted);
+      color: var(--sn-text-placeholder);
+      opacity: 1;
     }
 
-    .notify__input:focus {
-      border-color: var(--blue-light);
-      box-shadow: 0 0 0 3px rgba(143,184,222,0.1);
+    .notify__input:focus-visible {
+      outline: none;
+      border-color: var(--sn-navy-300);
+      box-shadow: 0 0 0 3px rgba(143, 184, 222, 0.42);
     }
 
+    /* Single Saffron accent CTA per view — Navy 900 text on Saffron 500 (UX-06 §4.3, §8.6) */
     .notify__btn {
-      padding: 14px 28px;
-      background: linear-gradient(135deg, var(--navy) 0%, var(--blue-glow) 100%);
-      border: none;
-      border-radius: 12px;
-      color: white;
-      font-family: var(--font-en);
+      flex: none;
+      height: var(--sn-control-lg);
+      padding-inline: var(--sn-space-5);
+      background: var(--sn-accent);
+      color: var(--sn-accent-ink);
+      border: 1px solid transparent;
+      border-radius: var(--sn-radius-sm);
+      font-family: var(--sn-font-text);
+      font-size: 16px;
       font-weight: 600;
-      font-size: 0.95rem;
       cursor: pointer;
-      transition: all 0.3s ease;
       white-space: nowrap;
+      transition: background var(--sn-dur-fast) var(--sn-ease);
+    }
+
+    :lang(ar) .notify__btn {
+      font-family: var(--sn-font-text-ar);
     }
 
     .notify__btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 25px rgba(20,73,118,0.4);
+      background: var(--sn-saffron-400);
     }
 
-    .notify__btn:active {
-      transform: translateY(0);
+    .notify__btn:focus-visible {
+      outline: 3px solid var(--sn-base-white);
+      outline-offset: 2px;
     }
 
     .notify__hint {
-      font-size: 0.8rem;
-      color: var(--text-muted);
+      margin: var(--sn-space-2) 0 0;
+      font-size: 13px;
+      color: var(--sn-slate-300);
     }
 
+    /* Palm 700 success notice (UX-06 §4.3, §8.2) */
     .notify__success {
       display: none;
-      padding: 14px 20px;
-      background: rgba(52,211,153,0.1);
-      border: 1px solid rgba(52,211,153,0.3);
-      border-radius: 12px;
-      color: #34D399;
-      font-size: 0.9rem;
-      text-align: center;
+      align-items: flex-start;
+      gap: 10px;
+      padding: var(--sn-space-3) var(--sn-space-4);
+      border-radius: var(--sn-radius-sm);
+      background: var(--sn-success-bg);
+      color: var(--sn-success);
+      border-inline-start: 3px solid var(--sn-success);
+      font-size: 15px;
+      font-weight: 500;
     }
 
-    /* ─── Features Grid ─── */
-    .features {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: var(--space-xl) var(--space-lg) var(--space-2xl);
+    .notify__success.is-visible {
+      display: flex;
+    }
+
+    .notify__success .sn-icon {
+      margin-top: 2px;
+    }
+
+    /* ─── Sami & Salem Hero Artwork ─── */
+    .hero-art {
+      display: flex;
+      justify-content: flex-end;
+      align-items: flex-end;
+    }
+
+    .hero-characters {
+      display: block;
       width: 100%;
+      max-width: 480px;
+      height: auto;
+      max-height: 440px;
+      object-fit: contain;
+      object-position: bottom;
+    }
+
+    /* ─── Channels & Visitor Strip ─── */
+    .channels-band {
+      background: var(--sn-surface);
+      border-bottom: 1px solid var(--sn-border);
+      padding: var(--sn-space-5) var(--side);
+    }
+
+    .channels-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sn-space-4);
+    }
+
+    .visitor-counter {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sn-space-2);
+      padding: 6px 14px;
+      background: var(--sn-bg-subtle);
+      border: 1px solid var(--sn-border);
+      border-radius: var(--sn-radius-md);
+      color: var(--sn-text-secondary);
+      font-size: 14px;
+    }
+
+    .visitor-counter .sn-icon {
+      color: var(--sn-navy-700);
+    }
+
+    .visitor-counter__number {
+      font-weight: 600;
+      color: var(--sn-navy-700);
+      font-size: 16px;
+    }
+
+    .social-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--sn-space-3);
+    }
+
+    .social-label {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--sn-text-muted);
+    }
+
+    .social {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--sn-space-2);
+    }
+
+    .social__link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: var(--sn-control-md);
+      height: var(--sn-control-md);
+      border-radius: var(--sn-radius-sm);
+      background: var(--sn-surface);
+      border: 1px solid var(--sn-border);
+      color: var(--sn-text-secondary);
+      text-decoration: none;
+      transition: border-color var(--sn-dur-fast) var(--sn-ease), color var(--sn-dur-fast) var(--sn-ease), background var(--sn-dur-fast) var(--sn-ease);
+    }
+
+    .social__link:hover {
+      border-color: var(--sn-navy-700);
+      color: var(--sn-navy-700);
+      background: var(--sn-navy-50);
+    }
+
+    .social__link svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    /* ─── What We're Building (UX-06 §9.1 Panels: 1px border, 8px radius, no shadow, 3px Navy title stroke) ─── */
+    main {
+      flex: 1;
+    }
+
+    .features {
+      padding: clamp(2.5rem, 5vw, 4rem) var(--side);
+    }
+
+    .features__header {
+      margin-bottom: var(--sn-space-6);
+    }
+
+    .features__overline {
+      margin: 0 0 var(--sn-space-1);
     }
 
     .features__title {
-      text-align: center;
-      font-size: 1rem;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      color: var(--text-muted);
-      margin-bottom: var(--space-xl);
+      margin: 0;
     }
 
     .features__grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: var(--space-md);
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: var(--sn-space-5);
     }
 
-    .feature-card {
-      background: var(--bg-card);
-      border: 1px solid rgba(143,184,222,0.08);
-      border-radius: 16px;
-      padding: var(--space-lg);
-      transition: all 0.3s ease;
+    .sn-panel-card {
+      background: var(--sn-surface);
+      border: 1px solid var(--sn-border);
+      border-radius: var(--sn-radius-md);
+      padding: var(--sn-space-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sn-space-3);
     }
 
-    .feature-card:hover {
-      border-color: rgba(143,184,222,0.25);
-      background: var(--bg-card-hover);
-      transform: translateY(-4px);
-    }
-
-    .feature-card__icon {
-      width: 48px;
-      height: 48px;
-      background: rgba(143,184,222,0.1);
-      border-radius: 12px;
+    .sn-panel-card__head {
       display: flex;
       align-items: center;
-      justify-content: center;
-      margin-bottom: var(--space-sm);
-      font-size: 1.5rem;
+      gap: var(--sn-space-3);
     }
 
-    .feature-card__title {
-      font-size: 1.05rem;
+    .sn-panel-card__icon {
+      width: 36px;
+      height: 36px;
+      flex: none;
+      border-radius: var(--sn-radius-sm);
+      background: var(--sn-navy-50);
+      color: var(--sn-navy-700);
+      display: inline-grid;
+      place-items: center;
+    }
+
+    .sn-panel-card__title {
+      margin: 0;
+      font-family: var(--sn-font-text);
+      font-size: 17px;
       font-weight: 600;
-      margin-bottom: 8px;
-      color: var(--text-primary);
-    }
-
-    .feature-card__desc {
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-      line-height: 1.7;
-    }
-
-    /* ─── Visitor Counter ─── */
-    .visitor-counter {
+      line-height: 1.4;
+      color: var(--sn-text);
       display: flex;
       align-items: center;
-      justify-content: center;
       gap: 10px;
-      padding: var(--space-sm) 0;
-      margin-bottom: var(--space-lg);
-      animation: fadeInUp 0.8s ease-out 0.5s both;
     }
 
-    .visitor-counter__icon {
-      font-size: 1.1rem;
+    :lang(ar) .sn-panel-card__title {
+      font-family: var(--sn-font-text-ar);
+      line-height: 1.6;
     }
 
-    .visitor-counter__text {
-      font-size: 0.9rem;
-      color: var(--text-muted);
+    /* Signature 3px Navy stroke before panel title (one stroke of the mark — UX-06 §9.1) */
+    .sn-panel-card__title::before {
+      content: "";
+      flex: none;
+      inline-size: 3px;
+      block-size: 16px;
+      background: var(--sn-navy-700);
     }
 
-    .visitor-counter__number {
-      color: var(--blue-light);
-      font-weight: 700;
-      font-variant-numeric: tabular-nums;
-      font-size: 1.1rem;
+    .sn-panel-card__desc {
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--sn-text-secondary);
     }
 
-    /* ─── Social Links ─── */
-    .social {
+    :lang(ar) .sn-panel-card__desc {
+      line-height: 1.8;
+    }
+
+    /* ─── Official Sadu Footer (UX-06 §3.6 & §6, matches apps/site) ─── */
+    .site-footer {
+      background: var(--sn-teen-50) url("assets/brand/pattern/sadu-band.svg") repeat-x top / auto 12px;
+      padding: calc(var(--sn-space-6) + 12px) var(--side) var(--sn-space-6);
+      color: var(--sn-text-secondary);
+      font-size: 14px;
+    }
+
+    .footer-inner {
       display: flex;
-      justify-content: center;
-      gap: var(--space-md);
-      margin-bottom: var(--space-lg);
-      animation: fadeInUp 0.8s ease-out 0.6s both;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sn-space-4) var(--sn-space-6);
     }
 
-    .social__link {
+    .footer-brand {
       display: flex;
       align-items: center;
-      justify-content: center;
-      width: 46px;
-      height: 46px;
-      border-radius: 12px;
-      background: var(--bg-card);
-      border: 1px solid rgba(143,184,222,0.12);
-      color: var(--text-secondary);
-      text-decoration: none;
-      transition: all 0.3s ease;
+      gap: var(--sn-space-3);
     }
 
-    .social__link:hover {
-      border-color: var(--blue-light);
-      color: var(--blue-light);
-      transform: translateY(-3px);
-      box-shadow: 0 6px 20px rgba(20,73,118,0.25);
+    .footer-brand__mark {
+      display: block;
+      height: 28px; /* UX-06 §3.6: Website footer mark = 28 px */
+      width: auto;
+      flex: none;
     }
 
-    .social__link svg {
-      width: 20px;
-      height: 20px;
-      fill: currentColor;
+    .footer-copy {
+      margin: 0;
+      color: var(--sn-text-secondary);
     }
 
-    /* ─── Footer ─── */
-    .footer {
-      text-align: center;
-      padding: var(--space-lg);
-      border-top: 1px solid rgba(143,184,222,0.08);
+    .footer-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--sn-space-4);
     }
 
-    .footer__email {
-      color: var(--blue-light);
-      text-decoration: none;
+    .footer-email {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--sn-link);
       font-weight: 500;
-      transition: opacity 0.3s;
+      text-decoration: none;
     }
 
-    .footer__email:hover {
-      opacity: 0.8;
+    .footer-email:hover {
+      text-decoration: underline;
     }
 
-    .footer__copy {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-top: 8px;
+    .footer-lang {
+      background: transparent;
+      border: 0;
+      padding: 4px 0;
+      color: var(--sn-link);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
     }
 
-    /* ─── Animations ─── */
-    @keyframes fadeInUp {
-      from {
-        opacity: 0;
-        transform: translateY(24px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+    .footer-lang:hover {
+      text-decoration: underline;
     }
 
-    /* ─── Floating particles ─── */
-    .particles {
-      position: fixed;
-      inset: 0;
-      z-index: 0;
-      pointer-events: none;
-      overflow: hidden;
-    }
-
-    .particle {
-      position: absolute;
-      width: 4px;
-      height: 4px;
-      background: var(--blue-light);
-      border-radius: 50%;
-      opacity: 0;
-      animation: float linear infinite;
-    }
-
-    @keyframes float {
-      0%   { opacity: 0; transform: translateY(100vh) scale(0); }
-      10%  { opacity: 0.4; }
-      90%  { opacity: 0.1; }
-      100% { opacity: 0; transform: translateY(-10vh) scale(1); }
-    }
-
-    /* ─── Responsive ─── */
-    @media (max-width: 640px) {
-      .nav {
-        padding: var(--space-sm);
-      }
-
+    /* ─── Responsive Rules ─── */
+    @media (max-width: 56rem) {
       .hero {
-        padding: var(--space-lg) var(--space-sm);
+        grid-template-columns: 1fr;
+        gap: var(--sn-space-5);
+      }
+
+      .hero-text {
+        padding-bottom: 0;
+      }
+
+      .hero-art {
+        justify-content: center;
+      }
+
+      .hero-characters {
+        max-height: 300px;
+      }
+    }
+
+    @media (max-width: 40rem) {
+      .site-header {
+        justify-content: space-between;
+      }
+
+      .brand-lockup img {
+        height: 30px;
       }
 
       .countdown {
-        gap: var(--space-xs);
-      }
-
-      .countdown__number {
-        min-width: 64px;
-        padding: 12px 14px;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: var(--sn-space-2);
       }
 
       .notify__form {
@@ -633,227 +716,287 @@
         width: 100%;
       }
 
-      .social {
-        gap: var(--space-sm);
+      .channels-inner,
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
       }
+    }
 
-      .features {
-        padding: var(--space-lg) var(--space-sm);
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
       }
     }
   </style>
 </head>
 <body>
 
-  <!-- Background effects -->
-  <div class="bg-grid"></div>
-  <div class="bg-gradient"></div>
-  <div class="particles" id="particles"></div>
+  <!-- ═══ Official Senafiy SVG Icon Sprite (UX-06 §7 — inlined for universal embed compatibility) ═══ -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter">
+    <symbol id="sn-work-order" viewBox="0 0 24 24"><path d="M8 4H5V21H19V4H16"/><path d="M9 3H15V6H9Z"/><path d="M8 11H16M8 15H13"/></symbol>
+    <symbol id="sn-building" viewBox="0 0 24 24"><path d="M4 21V5L7 3H13L16 5V21"/><path d="M16 10H20V21"/><path d="M2 21H22"/><path d="M8 7H12M8 11H12M8 15H12"/></symbol>
+    <symbol id="sn-saving" viewBox="0 0 24 24"><path d="M3 6L9 12L13 9L20 16"/><path d="M14 16H20V10"/></symbol>
+    <symbol id="sn-vendor" viewBox="0 0 24 24"><path d="M2 6H14V17H2Z"/><path d="M14 9H18L22 13V17H14"/><path d="M5 17V20H8V17M16 17V20H19V17"/></symbol>
+    <symbol id="sn-technician" viewBox="0 0 24 24"><path d="M7 9V7L9 4H15L17 7V9Z"/><path d="M5 9H19"/><path d="M8 11L10 14H14L16 11"/><path d="M4 21V19L7 16H17L20 19V21"/></symbol>
+    <symbol id="sn-location" viewBox="0 0 24 24"><path d="M12 22L5 13V7L9 3H15L19 7V13Z"/><path d="M10 8H14V12H10Z"/></symbol>
+    <symbol id="sn-message" viewBox="0 0 24 24"><path d="M3 4H21V17H10L5 21V17H3Z"/><path d="M7 9H17M7 13H13"/></symbol>
+    <symbol id="sn-check" viewBox="0 0 24 24"><path d="M4 12L9 17L20 6"/></symbol>
+    <symbol id="sn-user" viewBox="0 0 24 24"><path d="M9 3H15L17 5V10L15 12H9L7 10V5Z"/><path d="M4 21V18L7 15H17L20 18V21"/></symbol>
+  </svg>
 
-  <div class="page-wrapper">
-
-    <!-- ═══ Navigation ═══ -->
-    <nav class="nav">
-      <a href="/" class="nav__logo" aria-label="Senafiy Home">
-        <img src="assets/favicon.svg" alt="Senafiy" class="nav__logo-mark" width="40" height="40">
-        <div class="nav__logo-text"><span>S</span>enafiy</div>
-      </a>
-      <button class="nav__lang" onclick="toggleLang()" aria-label="Switch language">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+  <!-- ═══ Header (UX-06 §3.6) ═══ -->
+  <header class="site-header">
+    <a href="/" class="brand-lockup" aria-label="Senafiy سنافي">
+      <img src="assets/brand/logo/senafiy-lockup-bilingual.svg" alt="Senafiy سنافي" height="36">
+    </a>
+    <div class="header-actions">
+      <button type="button" class="lang-btn sn-lang-switch" onclick="toggleLang()" aria-label="Switch language">
         <span id="langLabel">العربية</span>
       </button>
-    </nav>
+    </div>
+  </header>
 
-    <!-- ═══ Hero ═══ -->
-    <main class="hero">
-
-      <!-- Status badge -->
-      <div class="hero__badge">
-        <span class="hero__badge-dot"></span>
-        <span id="badgeText">Under Development — Launching Soon</span>
-      </div>
-
-      <!-- Title -->
-      <h1 class="hero__title">
-        <span id="titleLine1">Operations, Without the</span><br>
-        <span class="hero__title-gradient" id="titleLine2">Main Contractor</span>
-      </h1>
-
-      <!-- Subtitle -->
-      <p class="hero__subtitle" id="subtitleEn">
-        Senafiy is a B2B operations platform that lets facility owners in Saudi Arabia
-        execute maintenance and multi-trade work directly — organise, sequence, source,
-        and prove the saving.
-      </p>
-      <p class="hero__subtitle hero__subtitle-ar" id="subtitleAr">
-        سنافي هي منصة عمليات B2B تمكّن مُلّاك المنشآت في المملكة العربية السعودية
-        من تنفيذ أعمال الصيانة والحِرف المتعددة مباشرة — تنظيم، ترتيب، توريد، وإثبات التوفير.
-      </p>
-
-      <!-- Countdown timer -->
-      <div class="countdown" aria-label="Launch countdown">
-        <div class="countdown__item">
-          <div class="countdown__number" id="days">--</div>
-          <div class="countdown__label" id="daysLabel">Days</div>
+  <main>
+    <!-- ═══ Night Weave Hero (UX-06 §6 & §18, aligned with apps/site) ═══ -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-text">
+        <div class="hero-status">
+          <span class="hero-status__dot" aria-hidden="true"></span>
+          <span><span id="badgeText">Under Construction · Launching</span> <span class="sn-num" dir="ltr">31/01/2027</span></span>
         </div>
-        <div class="countdown__item">
-          <div class="countdown__number" id="hours">--</div>
-          <div class="countdown__label" id="hoursLabel">Hours</div>
-        </div>
-        <div class="countdown__item">
-          <div class="countdown__number" id="minutes">--</div>
-          <div class="countdown__label" id="minutesLabel">Minutes</div>
-        </div>
-        <div class="countdown__item">
-          <div class="countdown__number" id="seconds">--</div>
-          <div class="countdown__label" id="secondsLabel">Seconds</div>
-        </div>
-      </div>
 
-      <!-- Notification form -->
-      <div class="notify">
-        <form class="notify__form" id="notifyForm" onsubmit="handleNotify(event)">
-          <input
-            type="email"
-            class="notify__input"
-            id="emailInput"
-            placeholder="Enter your email for early access"
-            required
-            aria-label="Email address"
-          >
-          <button type="submit" class="notify__btn" id="notifyBtn">Notify Me</button>
-        </form>
-        <p class="notify__hint" id="notifyHint">
-          Be the first to know when we launch. No spam, ever.
+        <h1 id="heroTitle">From scattered to sorted</h1>
+        <p class="hero-other" id="heroOther" lang="ar">من البعثرة إلى النظام</p>
+
+        <p class="hero-lead" id="heroLead">
+          A B2B operations platform for facility maintenance and multi-trade works in Saudi Arabia — run work without a main contractor. The site is under construction.
         </p>
-        <div class="notify__success" id="notifySuccess">
-          ✓ You're on the list! We'll notify you when Senafiy launches.
+
+        <!-- Countdown Timer (Target: 2027-01-31 00:00 AST) -->
+        <div class="countdown-wrap">
+          <p class="countdown-heading"><span id="countdownHeading">Time to launch</span> (<span class="sn-num" dir="ltr">31/01/2027</span>)</p>
+          <div class="countdown" aria-label="Launch countdown">
+            <div class="countdown__item">
+              <div class="countdown__number sn-num" id="days">--</div>
+              <div class="countdown__label" id="daysLabel">Days</div>
+            </div>
+            <div class="countdown__item">
+              <div class="countdown__number sn-num" id="hours">--</div>
+              <div class="countdown__label" id="hoursLabel">Hours</div>
+            </div>
+            <div class="countdown__item">
+              <div class="countdown__number sn-num" id="minutes">--</div>
+              <div class="countdown__label" id="minutesLabel">Minutes</div>
+            </div>
+            <div class="countdown__item">
+              <div class="countdown__number sn-num" id="seconds">--</div>
+              <div class="countdown__label" id="secondsLabel">Seconds</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Early Access Notification Form (Private sync to Google Drive / Sheets) -->
+        <div class="notify">
+          <label for="emailInput" class="notify__label" id="notifyLabel">Early access notification</label>
+          <form class="notify__form" id="notifyForm" onsubmit="handleNotify(event)">
+            <input
+              type="email"
+              class="notify__input"
+              id="emailInput"
+              placeholder="name@company.sa"
+              required
+              autocomplete="email"
+            >
+            <button type="submit" class="notify__btn" id="notifyBtn">Notify Me</button>
+          </form>
+          <p class="notify__hint" id="notifyHint">
+            We will write once when Senafiy launches.
+          </p>
+          <div class="notify__success" id="notifySuccess" role="status" aria-live="polite">
+            <svg class="sn-icon" width="20" height="20" aria-hidden="true"><use href="#sn-check"/></svg>
+            <span id="notifySuccessText">Thank you. Your email is recorded and we will notify you at launch.</span>
+          </div>
         </div>
       </div>
 
-      <!-- Visitor counter -->
-      <div class="visitor-counter">
-        <span class="visitor-counter__icon">👁</span>
-        <span class="visitor-counter__text" id="visitorLabel">Visitors since launch:</span>
-        <span class="visitor-counter__number" id="visitorCount">0</span>
-      </div>
-
-      <!-- Social media links -->
-      <div class="social">
-        <!-- LinkedIn -->
-        <a href="https://www.linkedin.com/company/senafiy" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="LinkedIn" title="LinkedIn">
-          <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-        </a>
-        <!-- X (Twitter) -->
-        <a href="https://x.com/senafiy" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="X (Twitter)" title="X">
-          <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-        </a>
-        <!-- YouTube -->
-        <a href="https://www.youtube.com/@senafiy" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="YouTube" title="YouTube">
-          <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-        </a>
-        <!-- TikTok -->
-        <a href="https://www.tiktok.com/@senafiy" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="TikTok" title="TikTok">
-          <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
-        </a>
-        <!-- Snapchat -->
-        <a href="https://www.snapchat.com/add/senafiy" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="Snapchat" title="Snapchat">
-          <svg viewBox="0 0 24 24"><path d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12.998-.262.175-.074.349-.074.523.007.174.082.29.223.34.39.1.312-.036.652-.288.812-.13.082-.276.16-.416.226-.47.22-1.124.39-1.366.643-.24.262-.35.636-.291 1.011.13.853.675 1.692 1.246 2.41.776.975 1.697 1.67 2.366 2.033.33.178.608.36.74.602.187.355.08.715-.044.925-.306.51-.954.712-1.6.886-.267.071-.534.145-.765.245-.516.22-.79.491-.917.85-.062.172-.13.404-.13.62 0 .136.022.225.04.277-.04.156-.098.37-.27.548-.28.292-.75.487-1.396.58-.65.095-1.19.186-1.715.333-.516.148-.962.365-1.362.636-.768.52-1.531.822-2.379.822-.06 0-.12-.003-.181-.008-.059.005-.117.008-.177.008-.849 0-1.612-.302-2.38-.822-.4-.27-.846-.488-1.362-.636-.524-.147-1.065-.238-1.715-.333-.647-.093-1.116-.288-1.396-.58-.172-.178-.23-.392-.27-.548.018-.052.04-.141.04-.277 0-.216-.068-.448-.13-.62-.127-.359-.4-.63-.917-.85-.231-.1-.498-.174-.765-.245-.647-.174-1.294-.376-1.6-.886-.124-.21-.23-.57-.044-.925.132-.242.41-.424.74-.602.67-.362 1.59-1.058 2.365-2.032.572-.718 1.117-1.557 1.247-2.41.059-.376-.052-.75-.292-1.012-.241-.252-.895-.422-1.365-.643-.14-.065-.286-.143-.416-.225-.252-.16-.388-.5-.287-.812.046-.169.166-.309.34-.39.174-.082.348-.082.523-.008.34.143.698.278.998.262.198 0 .326-.045.401-.09-.008-.165-.018-.33-.03-.51l-.003-.06c-.104-1.628-.23-3.654.3-4.847C7.86 1.069 11.216.793 12.206.793z"/></svg>
-        </a>
-        <!-- WhatsApp Business -->
-        <a href="https://wa.me/966548688019" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="WhatsApp Business" title="WhatsApp Business">
-          <svg viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.043.072.043.419-.101.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.112.551 4.095 1.517 5.824l-1.609 5.874 6.046-1.587c1.768 1.042 3.829 1.644 6.03 1.644 6.627 0 12-5.373 12-12s-5.373-12-12-12z"/></svg>
-        </a>
-      </div>
-
-    </main>
-
-    <!-- ═══ Features ═══ -->
-    <section class="features" aria-label="Platform features">
-      <h2 class="features__title" id="featuresTitle">What We're Building</h2>
-      <div class="features__grid">
-
-        <div class="feature-card">
-          <div class="feature-card__icon">📋</div>
-          <h3 class="feature-card__title" id="f1Title">Work Order Management</h3>
-          <p class="feature-card__desc" id="f1Desc">
-            Break complex maintenance into sequenced tasks across trades,
-            with dependency tracking and real-time progress.
-          </p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-card__icon">🏢</div>
-          <h3 class="feature-card__title" id="f2Title">Facility & Asset Registry</h3>
-          <p class="feature-card__desc" id="f2Desc">
-            Organise properties, buildings, and assets in a structured registry
-            with role-based access for every team member.
-          </p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-card__icon">💰</div>
-          <h3 class="feature-card__title" id="f3Title">Prove the Saving</h3>
-          <p class="feature-card__desc" id="f3Desc">
-            Every job produces one number: what it cost versus the contractor's quote.
-            Credible, auditable, automatic.
-          </p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-card__icon">🔧</div>
-          <h3 class="feature-card__title" id="f4Title">Direct Vendor Sourcing</h3>
-          <p class="feature-card__desc" id="f4Desc">
-            Source materials and trades directly. Compare quotes, assign work,
-            and manage payments — no middleman.
-          </p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-card__icon">📱</div>
-          <h3 class="feature-card__title" id="f5Title">Technician Mobile App</h3>
-          <p class="feature-card__desc" id="f5Desc">
-            Offline-first PWA for technicians on-site. Submit proof of work,
-            update task status, even without connectivity.
-          </p>
-        </div>
-
-        <div class="feature-card">
-          <div class="feature-card__icon">🇸🇦</div>
-          <h3 class="feature-card__title" id="f6Title">Built for Saudi Arabia</h3>
-          <p class="feature-card__desc" id="f6Desc">
-            Arabic-first interface, data hosted in Riyadh, aligned with local
-            regulations, and designed around the way Saudi facilities actually operate.
-          </p>
-        </div>
-
+      <!-- Sami & Salem (UX-06 §18) -->
+      <div class="hero-art">
+        <img
+          class="hero-characters"
+          id="heroCharactersImg"
+          src="assets/brand/characters/sami-salem.svg"
+          alt="Sami and Salem, Senafiy's technician and site coordinator"
+          width="545"
+          height="485"
+        >
       </div>
     </section>
 
-    <!-- ═══ Footer ═══ -->
-    <footer class="footer">
-      <a href="mailto:ops@senafiy.com" class="footer__email">ops@senafiy.com</a>
-      <p class="footer__copy">© <span id="footerYear">2026</span> <span id="footerCopy">All rights reserved to Machine Language company (شركة لغة الآلة لتقنية المعلومات)</span></p>
-    </footer>
+    <!-- ═══ Visitor Counter & Social Channels Strip ═══ -->
+    <section class="channels-band" aria-label="Official channels and visitor count">
+      <div class="channels-inner">
+        <div class="visitor-counter">
+          <svg class="sn-icon" width="18" height="18" aria-hidden="true"><use href="#sn-user"/></svg>
+          <span id="visitorLabel">Visitors since launch:</span>
+          <span class="visitor-counter__number sn-num" id="visitorCount">0</span>
+        </div>
 
-  </div>
+        <div class="social-wrap">
+          <span class="social-label" id="socialLabel">Official channels:</span>
+          <div class="social">
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/company/senafiy" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <!-- X (Twitter) -->
+            <a href="https://x.com/senafiy" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="X" title="X">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <!-- YouTube -->
+            <a href="https://www.youtube.com/@senafiy" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@senafiy" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="TikTok" title="TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+            </a>
+            <!-- Snapchat -->
+            <a href="https://www.snapchat.com/add/senafiy" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="Snapchat" title="Snapchat">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12.998-.262.175-.074.349-.074.523.007.174.082.29.223.34.39.1.312-.036.652-.288.812-.13.082-.276.16-.416.226-.47.22-1.124.39-1.366.643-.24.262-.35.636-.291 1.011.13.853.675 1.692 1.246 2.41.776.975 1.697 1.67 2.366 2.033.33.178.608.36.74.602.187.355.08.715-.044.925-.306.51-.954.712-1.6.886-.267.071-.534.145-.765.245-.516.22-.79.491-.917.85-.062.172-.13.404-.13.62 0 .136.022.225.04.277-.04.156-.098.37-.27.548-.28.292-.75.487-1.396.58-.65.095-1.19.186-1.715.333-.516.148-.962.365-1.362.636-.768.52-1.531.822-2.379.822-.06 0-.12-.003-.181-.008-.059.005-.117.008-.177.008-.849 0-1.612-.302-2.38-.822-.4-.27-.846-.488-1.362-.636-.524-.147-1.065-.238-1.715-.333-.647-.093-1.116-.288-1.396-.58-.172-.178-.23-.392-.27-.548.018-.052.04-.141.04-.277 0-.216-.068-.448-.13-.62-.127-.359-.4-.63-.917-.85-.231-.1-.498-.174-.765-.245-.647-.174-1.294-.376-1.6-.886-.124-.21-.23-.57-.044-.925.132-.242.41-.424.74-.602.67-.362 1.59-1.058 2.365-2.032.572-.718 1.117-1.557 1.247-2.41.059-.376-.052-.75-.292-1.012-.241-.252-.895-.422-1.365-.643-.14-.065-.286-.143-.416-.225-.252-.16-.388-.5-.287-.812.046-.169.166-.309.34-.39.174-.082.348-.082.523-.008.34.143.698.278.998.262.198 0 .326-.045.401-.09-.008-.165-.018-.33-.03-.51l-.003-.06c-.104-1.628-.23-3.654.3-4.847C7.86 1.069 11.216.793 12.206.793z"/></svg>
+            </a>
+            <!-- WhatsApp Business -->
+            <a href="https://wa.me/966548688019" target="_blank" rel="noopener noreferrer" class="social__link" aria-label="WhatsApp Business" title="WhatsApp Business">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.275.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.043.072.043.419-.101.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.112.551 4.095 1.517 5.824l-1.609 5.874 6.046-1.587c1.768 1.042 3.829 1.644 6.03 1.644 6.627 0 12-5.373 12-12s-5.373-12-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ Platform Capabilities (UX-06 §9.1 Panels) ═══ -->
+    <section class="features" aria-labelledby="featuresTitle">
+      <div class="features__header">
+        <p class="sn-overline features__overline" id="featuresOverline">Platform Scope</p>
+        <h2 class="sn-h2 features__title" id="featuresTitle">What We Are Building</h2>
+      </div>
+
+      <div class="features__grid">
+        <article class="sn-panel-card">
+          <div class="sn-panel-card__head">
+            <span class="sn-panel-card__icon" aria-hidden="true">
+              <svg class="sn-icon" width="20" height="20"><use href="#sn-work-order"/></svg>
+            </span>
+            <h3 class="sn-panel-card__title" id="f1Title">Work Order Sequencing</h3>
+          </div>
+          <p class="sn-panel-card__desc" id="f1Desc">
+            Break multi-trade maintenance into ordered tasks with clear dependencies and live progress on each site.
+          </p>
+        </article>
+
+        <article class="sn-panel-card">
+          <div class="sn-panel-card__head">
+            <span class="sn-panel-card__icon" aria-hidden="true">
+              <svg class="sn-icon" width="20" height="20"><use href="#sn-building"/></svg>
+            </span>
+            <h3 class="sn-panel-card__title" id="f2Title">Facility &amp; Asset Registry</h3>
+          </div>
+          <p class="sn-panel-card__desc" id="f2Desc">
+            Organise facilities, buildings, and equipment in one registry with role-based access per site and team.
+          </p>
+        </article>
+
+        <article class="sn-panel-card">
+          <div class="sn-panel-card__head">
+            <span class="sn-panel-card__icon" aria-hidden="true">
+              <svg class="sn-icon" width="20" height="20"><use href="#sn-saving"/></svg>
+            </span>
+            <h3 class="sn-panel-card__title" id="f3Title">Prove the Saving</h3>
+          </div>
+          <p class="sn-panel-card__desc" id="f3Desc">
+            Every completed job records what it cost against a contractor's quote — clear, auditable, and backed by proof of work.
+          </p>
+        </article>
+
+        <article class="sn-panel-card">
+          <div class="sn-panel-card__head">
+            <span class="sn-panel-card__icon" aria-hidden="true">
+              <svg class="sn-icon" width="20" height="20"><use href="#sn-vendor"/></svg>
+            </span>
+            <h3 class="sn-panel-card__title" id="f4Title">Direct Vendor Sourcing</h3>
+          </div>
+          <p class="sn-panel-card__desc" id="f4Desc">
+            Source specialist trades and materials directly. Compare quotes, assign tasks, and track completion in one place.
+          </p>
+        </article>
+
+        <article class="sn-panel-card">
+          <div class="sn-panel-card__head">
+            <span class="sn-panel-card__icon" aria-hidden="true">
+              <svg class="sn-icon" width="20" height="20"><use href="#sn-technician"/></svg>
+            </span>
+            <h3 class="sn-panel-card__title" id="f5Title">Technician Field App</h3>
+          </div>
+          <p class="sn-panel-card__desc" id="f5Desc">
+            Built for technicians on-site with little digital overhead: step-by-step tasks, photo proof, and offline support.
+          </p>
+        </article>
+
+        <article class="sn-panel-card">
+          <div class="sn-panel-card__head">
+            <span class="sn-panel-card__icon" aria-hidden="true">
+              <svg class="sn-icon" width="20" height="20"><use href="#sn-location"/></svg>
+            </span>
+            <h3 class="sn-panel-card__title" id="f6Title">Built for Saudi Arabia</h3>
+          </div>
+          <p class="sn-panel-card__desc" id="f6Desc">
+            Arabic-first interface, data hosted in Riyadh, aligned with local regulations, and designed around how Saudi facilities actually operate.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══ Official Sadu Footer (UX-06 §3.6 & §6) ═══ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/brand/logo/senafiy-mark.svg" alt="Senafiy" class="footer-brand__mark" height="28">
+        <p class="footer-copy">
+          © <span class="sn-num" id="footerYear">2026</span>
+          <span id="footerCopy">All rights reserved to Machine Language company (شركة لغة الآلة لتقنية المعلومات)</span>
+        </p>
+      </div>
+
+      <div class="footer-meta">
+        <a href="mailto:ops@senafiy.com" class="footer-email">
+          <svg class="sn-icon" width="16" height="16" aria-hidden="true"><use href="#sn-message"/></svg>
+          <span>ops@senafiy.com</span>
+        </a>
+        <button type="button" class="footer-lang sn-lang-switch" onclick="toggleLang()" id="footerLangBtn">
+          العربية
+        </button>
+      </div>
+    </div>
+  </footer>
 
   <script>
     // ═══════════════════════════════════════════════════════
-    // COUNTDOWN TIMER
-    // Set your target launch date here
+    // COUNTDOWN TIMER — Target: 31/01/2027 (Asia/Riyadh +03:00)
     // ═══════════════════════════════════════════════════════
-    const LAUNCH_DATE = new Date('2027-01-01T00:00:00+03:00'); // Launch date: 1 January 2027
+    const LAUNCH_DATE = new Date('2027-01-31T00:00:00+03:00');
 
     function updateCountdown() {
       const now = new Date();
       const diff = LAUNCH_DATE - now;
 
       if (diff <= 0) {
-        document.getElementById('days').textContent = '0';
-        document.getElementById('hours').textContent = '0';
-        document.getElementById('minutes').textContent = '0';
-        document.getElementById('seconds').textContent = '0';
+        document.getElementById('days').textContent = '00';
+        document.getElementById('hours').textContent = '00';
+        document.getElementById('minutes').textContent = '00';
+        document.getElementById('seconds').textContent = '00';
         return;
       }
 
@@ -872,9 +1015,7 @@
     setInterval(updateCountdown, 1000);
 
     // ═══════════════════════════════════════════════════════
-    // VISITOR COUNTER (localStorage-based)
-    // For production, replace with a server-side counter or
-    // a service like CountAPI
+    // VISITOR COUNTER
     // ═══════════════════════════════════════════════════════
     function initVisitorCounter() {
       const STORAGE_KEY = 'senafiy_visitor_count';
@@ -882,16 +1023,19 @@
 
       let count = parseInt(localStorage.getItem(STORAGE_KEY) || '0', 10);
 
-      // Only increment if this is a new visitor (session)
       if (!sessionStorage.getItem(VISITED_KEY)) {
         count++;
         localStorage.setItem(STORAGE_KEY, String(count));
         sessionStorage.setItem(VISITED_KEY, '1');
       }
 
-      // Animate the counter
       const el = document.getElementById('visitorCount');
-      animateNumber(el, 0, count, 1500);
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reducedMotion) {
+        el.textContent = count.toLocaleString('en-US');
+      } else {
+        animateNumber(el, 0, count, 650);
+      }
     }
 
     function animateNumber(el, start, end, duration) {
@@ -901,9 +1045,8 @@
       function step(current) {
         const elapsed = current - startTime;
         const progress = Math.min(elapsed / duration, 1);
-        // Ease out cubic
         const eased = 1 - Math.pow(1 - progress, 3);
-        el.textContent = Math.floor(start + range * eased).toLocaleString();
+        el.textContent = Math.floor(start + range * eased).toLocaleString('en-US');
         if (progress < 1) requestAnimationFrame(step);
       }
 
@@ -913,8 +1056,8 @@
     initVisitorCounter();
 
     // ═══════════════════════════════════════════════════════
-    // NOTIFICATION FORM + GOOGLE DRIVE SYNC
-    // - Submissions are sent privately to your Google Drive / Google Sheets
+    // NOTIFICATION FORM + PRIVATE GOOGLE DRIVE SYNC
+    // - Submissions are sent privately to Google Drive / Google Sheets
     // - No subscriber lists or download links are exposed on the client side
     // ═══════════════════════════════════════════════════════
     const GOOGLE_SHEET_WEBHOOK_URL = ''; // ضع هنا رابط Google Apps Script الخاص بك
@@ -931,7 +1074,6 @@
         lang: currentLang
       };
 
-      // 1. إرسال سري ومشفر ومباشر إلى Google Sheets / Google Drive
       if (GOOGLE_SHEET_WEBHOOK_URL) {
         fetch(GOOGLE_SHEET_WEBHOOK_URL, {
           method: 'POST',
@@ -941,93 +1083,95 @@
         }).catch(() => {});
       }
 
-      // 2. إرسال إلى خادم الواجهة الخلفية الخاص إن وُجد
       fetch('/api/subscribe', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
       }).catch(() => {});
 
-      // إظهار رسالة النجاح وإخفاء النموذج فوراً
       document.getElementById('notifyForm').style.display = 'none';
       document.getElementById('notifyHint').style.display = 'none';
-      document.getElementById('notifySuccess').style.display = 'block';
+      document.getElementById('notifySuccess').classList.add('is-visible');
     }
 
     // ═══════════════════════════════════════════════════════
-    // FLOATING PARTICLES
-    // ═══════════════════════════════════════════════════════
-    function createParticles() {
-      const container = document.getElementById('particles');
-      const count = 20;
-
-      for (let i = 0; i < count; i++) {
-        const p = document.createElement('div');
-        p.classList.add('particle');
-        p.style.left = Math.random() * 100 + '%';
-        p.style.animationDuration = (8 + Math.random() * 12) + 's';
-        p.style.animationDelay = Math.random() * 10 + 's';
-        p.style.width = p.style.height = (2 + Math.random() * 3) + 'px';
-        container.appendChild(p);
-      }
-    }
-
-    createParticles();
-
-    // ═══════════════════════════════════════════════════════
-    // LANGUAGE TOGGLE (EN ↔ AR)
+    // BILINGUAL SWITCH (EN ↔ AR, English default per D263)
     // ═══════════════════════════════════════════════════════
     let currentLang = 'en';
 
     const translations = {
       ar: {
         langLabel: 'English',
-        badgeText: 'تحت التطوير — الإطلاق قريباً',
-        titleLine1: 'العمليات، بدون',
-        titleLine2: 'المقاول الرئيسي',
-        subtitleEn: '',
-        subtitleAr: 'سنافي هي منصة عمليات B2B تمكّن مُلّاك المنشآت في المملكة العربية السعودية من تنفيذ أعمال الصيانة والحِرف المتعددة مباشرة — تنظيم، ترتيب، توريد، وإثبات التوفير.',
+        footerLangBtn: 'English',
+        badgeText: 'قيد الإنشاء · الإطلاق',
+        heroTitle: 'من البعثرة إلى النظام',
+        heroOther: 'From scattered to sorted',
+        heroOtherLang: 'en',
+        heroLead: 'منصة عمليات B2B لتشغيل أعمال الصيانة والأعمال متعددة التخصصات في المملكة العربية السعودية دون مقاول رئيسي. الموقع قيد الإنشاء.',
+        countdownHeading: 'المتبقي على الإطلاق',
         daysLabel: 'أيام',
         hoursLabel: 'ساعات',
         minutesLabel: 'دقائق',
         secondsLabel: 'ثوان',
-        emailPlaceholder: 'أدخل بريدك الإلكتروني للوصول المبكر',
+        notifyLabel: 'التنبيه عند الإطلاق',
+        emailPlaceholder: 'name@company.sa',
         notifyBtn: 'أعلمني',
-        notifyHint: 'كن أول من يعلم عند الإطلاق. بدون إزعاج، أبداً.',
-        notifySuccess: '✓ أنت في القائمة! سنبلغك عند إطلاق سنافي.',
+        notifyHint: 'سنراسلك مرة واحدة عند إطلاق سنافي.',
+        notifySuccessText: 'شكراً لك. تم تسجيل بريدك الإلكتروني وسنُعلمك عند الإطلاق.',
         visitorLabel: 'الزوار منذ الإطلاق:',
+        socialLabel: 'القنوات الرسمية:',
+        featuresOverline: 'نطاق المنصة',
         featuresTitle: 'ما الذي نبنيه',
-        f1Title: 'إدارة أوامر العمل', f1Desc: 'تقسيم الصيانة المعقدة إلى مهام متسلسلة عبر الحِرف، مع تتبع التبعيات والتقدم الفوري.',
-        f2Title: 'سجل المنشآت والأصول', f2Desc: 'تنظيم العقارات والمباني والأصول في سجل منظم مع صلاحيات مبنية على الأدوار لكل عضو في الفريق.',
-        f3Title: 'إثبات التوفير', f3Desc: 'كل مهمة تنتج رقماً واحداً: ما تكلفته مقابل عرض المقاول. موثوق، قابل للتدقيق، تلقائي.',
-        f4Title: 'توريد مباشر من المزوّدين', f4Desc: 'استورد المواد والحِرف مباشرة. قارن العروض، أسند العمل، وأدر المدفوعات — بدون وسيط.',
-        f5Title: 'تطبيق الفني المتنقل', f5Desc: 'تطبيق PWA يعمل بدون إنترنت للفنيين في الموقع. أرسل إثبات العمل وحدّث حالة المهمة.',
-        f6Title: 'مبني للسعودية', f6Desc: 'واجهة عربية أولاً، بيانات مستضافة في الرياض، متوافق مع الأنظمة المحلية، ومصمم حول طريقة عمل المنشآت السعودية فعلياً.',
+        f1Title: 'ترتيب أوامر العمل',
+        f1Desc: 'تقسيم أعمال الصيانة متعددة الحِرف إلى مهام مرتّبة بتبعيات واضحة ومتابعة فورية في كل موقع.',
+        f2Title: 'سجل المرافق والأصول',
+        f2Desc: 'تنظيم المرافق والمباني والمعدات في سجل واحد بصلاحيات محددة لكل موقع وفريق عمل.',
+        f3Title: 'إثبات التوفير',
+        f3Desc: 'كل مهمة مكتملة تُظهر تكلفتها الفعلية مقابل عرض المقاول — أرقام واضحة مدعومة بإثبات العمل.',
+        f4Title: 'التوريد المباشر من المزوّدين',
+        f4Desc: 'التعامل المباشر مع الحِرف والمواد، ومقارنة العروض، وإسناد المهام ومتابعة التنفيذ في مكان واحد.',
+        f5Title: 'تطبيق الفني الميداني',
+        f5Desc: 'مصمم لفنّي الموقع بواجهة مبسّطة: خطوات واضحة، توثيق بالصور، وعمل مستمر حتى دون اتصال.',
+        f6Title: 'مصمم للمملكة العربية السعودية',
+        f6Desc: 'واجهة عربية أولاً، وبيانات مستضافة في الرياض، متوافق مع الأنظمة المحلية، ومصمم لطبيعة تشغيل المرافق في المملكة.',
+        heroCharactersAlt: 'سامي وسالم، فنّي سنافي ومنسّق الموقع',
         footerCopy: 'جميع الحقوق محفوظة لشركة لغة الآلة لتقنية المعلومات',
       },
       en: {
         langLabel: 'العربية',
-        badgeText: 'Under Development — Launching Soon',
-        titleLine1: 'Operations, Without the',
-        titleLine2: 'Main Contractor',
-        subtitleEn: 'Senafiy is a B2B operations platform that lets facility owners in Saudi Arabia execute maintenance and multi-trade work directly — organise, sequence, source, and prove the saving.',
-        subtitleAr: 'سنافي هي منصة عمليات B2B تمكّن مُلّاك المنشآت في المملكة العربية السعودية من تنفيذ أعمال الصيانة والحِرف المتعددة مباشرة — تنظيم، ترتيب، توريد، وإثبات التوفير.',
+        footerLangBtn: 'العربية',
+        badgeText: 'Under Construction · Launching',
+        heroTitle: 'From scattered to sorted',
+        heroOther: 'من البعثرة إلى النظام',
+        heroOtherLang: 'ar',
+        heroLead: 'A B2B operations platform for facility maintenance and multi-trade works in Saudi Arabia — run work without a main contractor. The site is under construction.',
+        countdownHeading: 'Time to launch',
         daysLabel: 'Days',
         hoursLabel: 'Hours',
         minutesLabel: 'Minutes',
         secondsLabel: 'Seconds',
-        emailPlaceholder: 'Enter your email for early access',
+        notifyLabel: 'Early access notification',
+        emailPlaceholder: 'name@company.sa',
         notifyBtn: 'Notify Me',
-        notifyHint: 'Be the first to know when we launch. No spam, ever.',
-        notifySuccess: "✓ You're on the list! We'll notify you when Senafiy launches.",
+        notifyHint: 'We will write once when Senafiy launches.',
+        notifySuccessText: 'Thank you. Your email is recorded and we will notify you at launch.',
         visitorLabel: 'Visitors since launch:',
-        featuresTitle: 'What We\'re Building',
-        f1Title: 'Work Order Management', f1Desc: 'Break complex maintenance into sequenced tasks across trades, with dependency tracking and real-time progress.',
-        f2Title: 'Facility & Asset Registry', f2Desc: 'Organise properties, buildings, and assets in a structured registry with role-based access for every team member.',
-        f3Title: 'Prove the Saving', f3Desc: 'Every job produces one number: what it cost versus the contractor\'s quote. Credible, auditable, automatic.',
-        f4Title: 'Direct Vendor Sourcing', f4Desc: 'Source materials and trades directly. Compare quotes, assign work, and manage payments — no middleman.',
-        f5Title: 'Technician Mobile App', f5Desc: 'Offline-first PWA for technicians on-site. Submit proof of work, update task status, even without connectivity.',
-        f6Title: 'Built for Saudi Arabia', f6Desc: 'Arabic-first interface, data hosted in Riyadh, aligned with local regulations, and designed around the way Saudi facilities actually operate.',
+        socialLabel: 'Official channels:',
+        featuresOverline: 'Platform Scope',
+        featuresTitle: 'What We Are Building',
+        f1Title: 'Work Order Sequencing',
+        f1Desc: 'Break multi-trade maintenance into ordered tasks with clear dependencies and live progress on each site.',
+        f2Title: 'Facility & Asset Registry',
+        f2Desc: 'Organise facilities, buildings, and equipment in one registry with role-based access per site and team.',
+        f3Title: 'Prove the Saving',
+        f3Desc: 'Every completed job records what it cost against a contractor\'s quote — clear, auditable, and backed by proof of work.',
+        f4Title: 'Direct Vendor Sourcing',
+        f4Desc: 'Source specialist trades and materials directly. Compare quotes, assign tasks, and track completion in one place.',
+        f5Title: 'Technician Field App',
+        f5Desc: 'Built for technicians on-site with little digital overhead: step-by-step tasks, photo proof, and offline support.',
+        f6Title: 'Built for Saudi Arabia',
+        f6Desc: 'Arabic-first interface, data hosted in Riyadh, aligned with local regulations, and designed around how Saudi facilities actually operate.',
+        heroCharactersAlt: "Sami and Salem, Senafiy's technician and site coordinator",
         footerCopy: 'All rights reserved to Machine Language company (شركة لغة الآلة لتقنية المعلومات)',
       }
     };
@@ -1040,31 +1184,25 @@
       html.lang = currentLang;
       html.dir  = currentLang === 'ar' ? 'rtl' : 'ltr';
 
-      // Update text content
-      for (const [id, text] of Object.entries(t)) {
+      for (const [id, value] of Object.entries(t)) {
+        if (id === 'heroOtherLang' || id === 'heroCharactersAlt' || id === 'emailPlaceholder') continue;
         const el = document.getElementById(id);
-        if (el) {
-          if (el.tagName === 'INPUT') el.placeholder = text;
-          else el.textContent = text;
-        }
+        if (el) el.textContent = value;
       }
 
-      // Show/hide subtitles
-      document.getElementById('subtitleEn').style.display = currentLang === 'ar' ? 'none' : '';
+      document.getElementById('emailInput').placeholder = t.emailPlaceholder;
 
-      // Update font for Arabic
-      if (currentLang === 'ar') {
-        document.body.style.fontFamily = "var(--font-ar)";
-      } else {
-        document.body.style.fontFamily = "var(--font-en)";
-      }
+      const heroOtherEl = document.getElementById('heroOther');
+      heroOtherEl.lang = t.heroOtherLang;
+
+      const charsImg = document.getElementById('heroCharactersImg');
+      if (charsImg) charsImg.alt = t.heroCharactersAlt;
     }
 
     // ═══════════════════════════════════════════════════════
-    // FOOTER YEAR
+    // FOOTER YEAR (Western digits)
     // ═══════════════════════════════════════════════════════
-    document.getElementById('footerYear').textContent = new Date().getFullYear();
+    document.getElementById('footerYear').textContent = String(new Date().getFullYear());
   </script>
-
 </body>
 </html>

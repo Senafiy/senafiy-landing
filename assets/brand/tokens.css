@@ -1,0 +1,152 @@
+:root {
+  /* ===== Senafiy brand tokens — UX-06 v1.0. Generated from tokens.json; do not edit by hand ===== */
+  --sn-navy-50: #EEF4FA;
+  --sn-navy-100: #D8E6F2;
+  --sn-navy-200: #B3CDE5;
+  --sn-navy-300: #8FB8DE;
+  --sn-navy-400: #5E93C3;
+  --sn-navy-500: #3473A8;
+  --sn-navy-600: #1F5C8F;
+  --sn-navy-700: #144976;
+  --sn-navy-800: #0F395D;
+  --sn-navy-900: #0B2A45;
+  --sn-navy-950: #071B2D;
+  --sn-slate-50: #F4F6F7;
+  --sn-slate-100: #E6EBEE;
+  --sn-slate-200: #CDD6DC;
+  --sn-slate-300: #B8C6CF;
+  --sn-slate-400: #8C9DA8;
+  --sn-slate-500: #718591;
+  --sn-slate-600: #5A707D;
+  --sn-slate-700: #485A65;
+  --sn-slate-800: #37454E;
+  --sn-slate-900: #262F36;
+  --sn-slate-950: #161C20;
+  --sn-teen-50: #FBF8F3;
+  --sn-teen-100: #F4EDE2;
+  --sn-teen-200: #E9DDCB;
+  --sn-teen-300: #D8C4A6;
+  --sn-teen-400: #C0A27A;
+  --sn-teen-500: #A3825A;
+  --sn-teen-600: #826645;
+  --sn-teen-700: #644E36;
+  --sn-saffron-50: #FDF6E7;
+  --sn-saffron-100: #FAE9C2;
+  --sn-saffron-200: #F5D58E;
+  --sn-saffron-300: #F0C46A;
+  --sn-saffron-400: #E5AE45;
+  --sn-saffron-500: #D69A2D;
+  --sn-saffron-600: #B67F1F;
+  --sn-saffron-700: #8E6216;
+  --sn-saffron-800: #6B4A12;
+  --sn-palm-50: #E9F4EE;
+  --sn-palm-100: #CDE7D8;
+  --sn-palm-500: #3A8F69;
+  --sn-palm-700: #2A7354;
+  --sn-palm-800: #22603F;
+  --sn-sadu-50: #FBEAE8;
+  --sn-sadu-100: #F5CDC9;
+  --sn-sadu-500: #C9473F;
+  --sn-sadu-700: #B23A34;
+  --sn-sadu-800: #8C2C27;
+  --sn-night-base: #0E2236;
+  --sn-night-raised: #16304A;
+  --sn-base-white: #FFFFFF;
+  --sn-base-black: #0B0F12;
+
+  /* semantic — light */
+  --sn-bg: var(--sn-base-white);
+  --sn-bg-subtle: var(--sn-slate-50);
+  --sn-bg-warm: var(--sn-teen-50);
+  --sn-surface: var(--sn-base-white);
+  --sn-surface-raised: var(--sn-base-white);
+  --sn-text: var(--sn-slate-900);
+  --sn-text-secondary: var(--sn-slate-700);
+  --sn-text-muted: var(--sn-slate-600);
+  --sn-text-placeholder: var(--sn-slate-600);
+  --sn-text-heading: var(--sn-navy-700);
+  --sn-text-on-brand: var(--sn-base-white);
+  --sn-link: var(--sn-navy-600);
+  --sn-border: var(--sn-slate-200);
+  --sn-border-input: var(--sn-slate-500);
+  --sn-border-strong: var(--sn-slate-600);
+  --sn-focus: var(--sn-navy-500);
+  --sn-action: var(--sn-navy-700);
+  --sn-action-hover: var(--sn-navy-600);
+  --sn-action-press: var(--sn-navy-800);
+  --sn-accent: var(--sn-saffron-500);
+  --sn-accent-ink: var(--sn-navy-900);
+  --sn-success: var(--sn-palm-700);
+  --sn-success-bg: var(--sn-palm-50);
+  --sn-warning: var(--sn-saffron-700);
+  --sn-warning-bg: var(--sn-saffron-50);
+  --sn-danger: var(--sn-sadu-700);
+  --sn-danger-bg: var(--sn-sadu-50);
+  --sn-info: var(--sn-navy-600);
+  --sn-info-bg: var(--sn-navy-50);
+
+  /* type */
+  --sn-font-display: 'Saudi Riyal', 'Readex Pro', 'Senafiy Arabic Text', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --sn-font-text: 'Saudi Riyal', 'IBM Plex Sans', 'Senafiy Arabic Text', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --sn-font-text-ar: 'Saudi Riyal', 'Senafiy Arabic Text', 'IBM Plex Sans', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+
+  /* spacing — 4px base */
+  --sn-space-0: 0px;
+  --sn-space-1: 4px;
+  --sn-space-2: 8px;
+  --sn-space-3: 12px;
+  --sn-space-4: 16px;
+  --sn-space-5: 20px;
+  --sn-space-6: 24px;
+  --sn-space-7: 32px;
+  --sn-space-8: 40px;
+  --sn-space-9: 48px;
+  --sn-space-10: 64px;
+  --sn-space-11: 80px;
+  --sn-space-12: 96px;
+
+  /* radius — soft corners for UI comfort (see UX-06 §3.6); chamfer reserved for brand surfaces */
+  --sn-radius-xs: 4px;
+  --sn-radius-sm: 6px;
+  --sn-radius-md: 8px;
+  --sn-radius-lg: 12px;
+  --sn-radius-xl: 16px;
+  --sn-radius-pill: 999px;
+  --sn-chamfer: 12px;
+
+  /* elevation */
+  --sn-shadow-1: 0 1px 2px rgba(11,42,69,.08), 0 1px 1px rgba(11,42,69,.04);
+  --sn-shadow-2: 0 4px 12px rgba(11,42,69,.10);
+  --sn-shadow-3: 0 12px 32px rgba(11,42,69,.14);
+
+  /* motion */
+  --sn-ease: cubic-bezier(.2,.0,.0,1);
+  --sn-dur-fast: 120ms;
+  --sn-dur: 200ms;
+  --sn-dur-slow: 320ms;
+
+  /* control heights */
+  --sn-control-sm: 32px;
+  --sn-control-md: 40px;
+  --sn-control-lg: 48px;
+  --sn-control-field: 56px; /* technician app */
+}
+
+[data-theme='dark'] {
+  --sn-bg: var(--sn-night-base);
+  --sn-bg-subtle: #12283E;
+  --sn-surface: var(--sn-night-raised);
+  --sn-surface-raised: #1C3A57;
+  --sn-text: #F2F5F7;
+  --sn-text-secondary: var(--sn-slate-300);
+  --sn-text-muted: var(--sn-slate-400);
+  --sn-text-placeholder: var(--sn-slate-400);
+  --sn-text-heading: #FFFFFF;
+  --sn-link: var(--sn-navy-300);
+  --sn-border: #2A4560;
+  --sn-border-input: var(--sn-slate-500);
+  --sn-focus: var(--sn-navy-300);
+  --sn-action: var(--sn-navy-300);
+  --sn-action-hover: var(--sn-navy-200);
+  --sn-text-on-brand: var(--sn-navy-950);
+}

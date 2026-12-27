@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <!-- Senafiy weave field (UX-06 §6): strands at the mark's 30° angle, cut and offset like the mark's interlock. Background use only, never behind body text smaller than 18px. -->
+  <defs><pattern id="sn-weave" width="128" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)">
+    <rect width="128" height="56" fill="#0E2236"/>
+    <rect x="0" y="6" width="88" height="14" fill="#14304B"/><rect x="64" y="34" width="88" height="14" fill="#14304B"/><rect x="-64" y="34" width="88" height="14" fill="#14304B"/>
+  </pattern></defs>
+  <rect width="1200" height="800" fill="url(#sn-weave)"/>
+</svg>
