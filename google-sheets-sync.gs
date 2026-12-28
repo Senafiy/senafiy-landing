@@ -22,9 +22,21 @@
  * 5. احذف أي كود موجود في المحرر، والصق هذا الكود بالكامل:
  */
 
+function doGet() {
+  return ContentService.createTextOutput(JSON.stringify({
+    status: 'ok',
+    service: 'Senafiy Waitlist Hook'
+  })).setMimeType(ContentService.MimeType.JSON);
+}
+
 function doPost(e) {
   var lock = LockService.getScriptLock();
-  lock.tryLock(10000);
+  if (!lock.tryLock(10000)) {
+    return ContentService.createTextOutput(JSON.stringify({
+      status: 'error',
+      message: 'Server busy'
+    })).setMimeType(ContentService.MimeType.JSON);
+  }
 
   try {
     var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
@@ -34,7 +46,7 @@ function doPost(e) {
       try {
         data = JSON.parse(e.postData.contents);
       } catch (err) {
-        data = e.parameter;
+        data = e.parameter || {};
       }
     } else if (e && e.parameter) {
       data = e.parameter;
@@ -48,13 +60,19 @@ function doPost(e) {
       })).setMimeType(ContentService.MimeType.JSON);
     }
 
-    // منع التكرار
+    // التأكد من وجود صف العناوين
     var lastRow = sheet.getLastRow();
+    if (lastRow === 0) {
+      sheet.appendRow(['#', 'البريد الإلكتروني', 'تاريخ التسجيل', 'المصدر', 'اللغة']);
+      lastRow = 1;
+    }
+
+    // منع التكرار
     var isDuplicate = false;
     if (lastRow > 1) {
       var existingEmails = sheet.getRange(2, 2, lastRow - 1, 1).getValues();
       for (var i = 0; i < existingEmails.length; i++) {
-        if (existingEmails[i][0].toString().toLowerCase() === email) {
+        if (existingEmails[i][0].toString().trim().toLowerCase() === email) {
           isDuplicate = true;
           break;
         }
@@ -65,14 +83,15 @@ function doPost(e) {
     if (!isDuplicate) {
       var nextIndex = Math.max(1, lastRow);
       var dateStr = Utilities.formatDate(new Date(), 'Asia/Riyadh', 'yyyy-MM-dd HH:mm:ss');
-      var source = data.source || 'Landing Page Direct';
-      var lang = data.lang || 'ar';
+      var source = (data.source || 'Landing Page Direct').toString().slice(0, 300);
+      var lang = (data.lang || 'ar').toString().slice(0, 16);
 
       sheet.appendRow([nextIndex, email, dateStr, source, lang]);
     }
 
     return ContentService.createTextOutput(JSON.stringify({
-      status: 'success'
+      status: 'success',
+      duplicate: isDuplicate
     })).setMimeType(ContentService.MimeType.JSON);
 
   } catch (error) {

@@ -1063,12 +1063,15 @@
     // - Submissions are sent privately to Google Drive / Google Sheets
     // - No subscriber lists or download links are exposed on the client side
     // ═══════════════════════════════════════════════════════
-    const GOOGLE_SHEET_WEBHOOK_URL = ''; // ضع هنا رابط Google Apps Script الخاص بك
+    const GOOGLE_SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbyUZOXVQOJM9UPOtzBAo_5AaoQGFAbgf-ITf0gtZVl1zlV9Za3ajtkfbzKWxKQCskGjVA/exec';
 
     function handleNotify(e) {
       e.preventDefault();
       const email = document.getElementById('emailInput').value.trim();
       if (!email) return;
+
+      const btn = document.getElementById('notifyBtn');
+      if (btn) btn.disabled = true;
 
       const payload = {
         email: email,
@@ -1081,16 +1084,19 @@
         fetch(GOOGLE_SHEET_WEBHOOK_URL, {
           method: 'POST',
           mode: 'no-cors',
-          headers: { 'Content-Type': 'application/json' },
+          keepalive: true,
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
           body: JSON.stringify(payload)
         }).catch(() => {});
       }
 
-      fetch('/api/subscribe', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      }).catch(() => {});
+      if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+        fetch('/api/subscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        }).catch(() => {});
+      }
 
       document.getElementById('notifyForm').style.display = 'none';
       document.getElementById('notifyHint').style.display = 'none';
