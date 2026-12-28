@@ -1,3 +1,8 @@
+# Senafiy (senafiy.com) — Search & AI Crawler Directives
+# Public pages, Arabic & English alternates, and llms.txt are open for indexing.
 User-agent: *
 Allow: /
+
 Sitemap: https://senafiy.com/sitemap.xml
+# AI / LLM Index: https://senafiy.com/llms.txt
+# Full Reference: https://senafiy.com/llms-full.txt

@@ -1,0 +1,35 @@
+# Senafiy (سنافي)
+
+> Senafiy is a B2B operations platform for facility maintenance and fragmented multi-trade works in Saudi Arabia — run work without a main contractor. Operated by Machine Language Information Technology Company (شركة لغة الآلة لتقنية المعلومات) in Riyadh, Saudi Arabia.
+>
+> سنافي (Senafiy) منصة عمليات سعودية موجهة للشركات (B2B) لإدارة وتشغيل أعمال صيانة المرافق والأعمال متعددة التخصصات في المملكة العربية السعودية دون مقاول رئيسي — من البعثرة إلى النظام.
+
+## Primary Pages
+
+- [Senafiy — English Home](https://senafiy.com/): Overview of the B2B facility maintenance operations platform, core capabilities, FAQ, and early access waitlist (launching 31 January 2027).
+- [سنافي — الصفحة الرئيسية بالعربية](https://senafiy.com/ar/): نظرة شاملة بالعربية على منصة سنافي لعمليات صيانة المرافق دون مقاول رئيسي، ونطاق المنصة، والأسئلة الشائعة، وقائمة الانتظار.
+- [Full Bilingual Knowledge Reference](https://senafiy.com/llms-full.txt): Detailed English and Arabic reference covering platform scope, operating model, Saudi regulatory posture, frequently asked questions, and brand disambiguation.
+
+## Key Facts
+
+- **Category:** B2B SaaS / PropTech / Facility Maintenance Operations Platform
+- **Operating Model:** Direct multi-trade work execution without a main contractor; output-priced tasks delivered by vetted specialist vendors (مزوّدون) or in-house technicians with checklist and photo proof.
+- **Target Market:** Facility owners, hospitality operators, commercial buildings, and multi-site organisations in Saudi Arabia (headquartered in Riyadh).
+- **Legal Entity:** Machine Language Information Technology Company (شركة لغة الآلة لتقنية المعلومات)
+- **Data Residency & Compliance:** Designed for Saudi Arabia with data hosted in Riyadh, Arabic-first UX, and alignment with local regulations (PDPL and ZATCA VAT invoicing).
+- **Planned Launch Date:** 31 January 2027
+
+## Disambiguation
+
+- Senafiy (`senafiy.com`) is a Saudi B2B facility maintenance software platform. It is unrelated to the pharmaceutical drug *Snafi* (Tadalafil / SPIMACO), *Snafi* tow-truck or food apps, `snafii.com` electronics, *Sana'i*, *Sanofi*, or *Sensifai*.
+
+## Official Channels
+
+- Email: ops@senafiy.com
+- LinkedIn: https://www.linkedin.com/company/senafiy
+- X: https://x.com/senafiy
+- YouTube: https://www.youtube.com/@senafiy
+- TikTok: https://www.tiktok.com/@senafiy
+- Snapchat: https://www.snapchat.com/add/senafiy
+- WhatsApp Business: https://wa.me/966548688019
+- GitHub: https://github.com/Senafiy

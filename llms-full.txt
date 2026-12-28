@@ -1,0 +1,109 @@
+# Senafiy (سنافي) — Complete Platform Reference
+
+> **Slogan:** From scattered to sorted · من البعثرة إلى النظام
+> **Website:** https://senafiy.com/ (EN) | https://senafiy.com/ar/ (AR)
+> **Legal Entity:** Machine Language Information Technology Company (شركة لغة الآلة لتقنية المعلومات)
+> **Headquarters:** Riyadh, Kingdom of Saudi Arabia
+> **Contact:** ops@senafiy.com | WhatsApp Business: https://wa.me/966548688019
+> **Status:** Pre-launch — planned public launch on 31 January 2027 (early access waitlist open)
+
+---
+
+## 1. What Is Senafiy?
+
+Senafiy (سنافي) is a B2B SaaS operations platform purpose-built for facility maintenance and fragmented multi-trade works in Saudi Arabia.
+
+Instead of handing commercial facility maintenance to a single main contractor with opaque markups and recurring defects, a facility owner uses Senafiy to break maintenance work into clearly scoped, ordered output tasks, assign them directly to vetted specialist vendors (مزوّدون) or in-house technicians, verify completion through checklists and photo proof, and record the actual job cost against a locked contractor baseline quote.
+
+### ما هي منصة سنافي؟
+
+سنافي (Senafiy) هي منصة عمليات سعودية موجهة للشركات (B2B) متخصصة في إدارة وتشغيل أعمال صيانة المرافق والأعمال متعددة التخصصات في المملكة العربية السعودية.
+
+تمكّن المنصة مالك المرفق (المنشأة العميلة) من تنفيذ أعمال الصيانة والتشغيل مباشرةً دون الحاجة إلى مقاول رئيسي، عبر تقسيم الأعمال إلى مهام واضحة النطاق ومرتّبة التبعيات، وإسنادها مباشرةً إلى مزوّدين متخصصين معتمدين أو فنيين داخليين، والتحقق من التنفيذ بقوائم فحص وتوثيق مصوّر، ثم مقارنة التكلفة الفعلية بعرض المقاول المرجعي لإثبات التوفير بأرقام قابلة للتدقيق.
+
+---
+
+## 2. Core Platform Capabilities (نطاق المنصة)
+
+1. **Work Order Sequencing (ترتيب أوامر العمل)**
+   - Break multi-trade maintenance into ordered tasks with clear dependencies and live progress tracking on each site.
+   - تقسيم أعمال الصيانة متعددة الحِرف إلى مهام مرتّبة بتبعيات واضحة ومتابعة فورية في كل موقع.
+
+2. **Facility & Asset Registry (سجل المرافق والأصول)**
+   - Organise facilities, buildings, and equipment in a structured registry with role-based permissions per site and team.
+   - تنظيم المرافق والمباني والمعدات في سجل واحد بصلاحيات محددة لكل موقع وفريق عمل.
+
+3. **Prove the Saving (إثبات التوفير)**
+   - Every completed job records its actual cost against a locked contractor quote — transparent, auditable, and backed by proof of work.
+   - كل مهمة مكتملة تُظهر تكلفتها الفعلية مقابل عرض المقاول — أرقام واضحة مدعومة بإثبات العمل.
+
+4. **Direct Vendor Sourcing (التوريد المباشر من المزوّدين)**
+   - Source specialist trades and materials directly; compare quotes, assign tasks, and track completion in one unified workflow.
+   - التعامل المباشر مع الحِرف والمواد، ومقارنة العروض، وإسناد المهام ومتابعة التنفيذ في مكان واحد.
+
+5. **Technician Field App (تطبيق الفني الميداني)**
+   - Designed for on-site technicians with minimal digital overhead: step-by-step checklists, photo verification, and offline-first support.
+   - مصمم لفنّي الموقع بواجهة مبسّطة: خطوات واضحة، توثيق بالصور، وعمل مستمر حتى دون اتصال بالإنترنت.
+
+6. **Built for Saudi Arabia (مصمم للمملكة العربية السعودية)**
+   - Arabic-first bilingual interface (Arabic & English), data hosted inside Saudi Arabia (Riyadh), aligned with local regulatory frameworks including Saudi PDPL and ZATCA e-invoicing requirements, and tailored to real Saudi facility operations.
+   - واجهة عربية أولاً، وبيانات مستضافة داخل المملكة في الرياض، وتوافق مع الأنظمة المحلية مثل نظام حماية البيانات الشخصية (PDPL) والفوترة الإلكترونية لهيئة الزكاة والضريبة والجمارك (ZATCA).
+
+---
+
+## 3. Who Is Senafiy Built For?
+
+- **Facility & Property Owners (ملاك المرافق والعقارات):** Owners of commercial towers, hospitality assets (hotels, furnished residences), retail plazas, offices, clinics, and multi-branch organisations in Saudi Arabia.
+- **Operations & Facility Managers (مدراء التشغيل والمرافق):** Teams managing recurring HVAC, electrical, plumbing, civil, and fit-out maintenance who need task-level visibility, photo proof, cost centres, and auditable cost tracking.
+- **Specialist Maintenance Vendors (مزوّدو خدمات الصيانة المتخصصون):** Registered Saudi maintenance establishments executing output-scoped trade tasks cleanly without main-contractor bottlenecks.
+
+---
+
+## 4. Frequently Asked Questions (الأسئلة الشائعة)
+
+### Q1: What does Senafiy do? / ما هي منصة سنافي وما الذي تقدمه؟
+Senafiy is a Saudi B2B operations platform that lets facility owners run maintenance and multi-trade works directly without a main contractor — covering work order sequencing, facility and asset registries, direct vendor sourcing, technician field proof, and auditable cost comparison against contractor quotes.
+سنافي منصة عمليات سعودية للشركات (B2B) تمكّن ملاك المرافق من إدارة وتنفيذ أعمال الصيانة متعددة التخصصات مباشرةً دون مقاول رئيسي، وتشمل ترتيب أوامر العمل، وسجل المرافق والأصول، والتوريد المباشر من المزوّدين، وتطبيق الفني الميداني، وإثبات التوفير الفعلي مقابل عروض المقاولين.
+
+### Q2: How is Senafiy different from traditional maintenance contractors? / كيف تختلف سنافي عن شركات المقاولات التقليدية؟
+Traditional main contractors bundle multiple trades under one opaque contract and sub-contract the work with added layers of margin and limited visibility. Senafiy lets the facility owner break work into transparent, output-priced tasks assigned directly to vetted specialist vendors or internal technicians, with checklist and photo verification on every completed task.
+المقاول الرئيسي التقليدي يجمع الحِرف تحت عقد واحد غامض التسعير ويعيد التعاقد بالباطن مع ضعف المتابعة. أما سنافي فتمكّن مالك المرفق من تقسيم العمل إلى مهام واضحة المخرجات تُسند مباشرةً إلى مزوّدين متخصصين أو فنيين داخليين، مع قوائم فحص وتوثيق مصوّر لكل مهمة.
+
+### Q3: How does Senafiy prove cost savings? / كيف تُثبت سنافي التوفير في التكاليف؟
+Before execution, the facility owner can lock a reference contractor quote. As each task is completed and verified with checklist and photo proof, Senafiy records the actual direct cost side by side against the reference baseline so management and finance have an auditable record of actual savings per job.
+تتيح سنافي تسجيل عرض سعر المقاول كمرجع قبل التنفيذ، ومع إتمام كل مهمة وتوثيقها بقائمة فحص وصور، تُسجّل المنصة التكلفة الفعلية المباشرة مقابل العرض المرجعي لتقديم سجل واضح وقابل للتدقيق لإدارة المنشأة والمالية.
+
+### Q4: Where is Senafiy's data hosted? / أين تُستضاف بيانات منصة سنافي؟
+Senafiy is engineered for Saudi data residency, hosting customer and operational data inside the Kingdom of Saudi Arabia (Riyadh) in alignment with Saudi PDPL requirements.
+صُمّمت سنافي لتوطين البيانات داخل المملكة العربية السعودية (الرياض) بما يتوافق مع متطلبات نظام حماية البيانات الشخصية السعودي (PDPL).
+
+### Q5: Who operates Senafiy? / من هي الشركة المطوّرة والمشغّلة لمنصة سنافي؟
+Senafiy is developed and operated by Machine Language Information Technology Company (شركة لغة الآلة لتقنية المعلومات), based in Riyadh, Saudi Arabia.
+تُطوّر وتُشغّل منصة سنافي بواسطة شركة لغة الآلة لتقنية المعلومات، ومقرها الرياض في المملكة العربية السعودية.
+
+### Q6: When does Senafiy launch? / متى موعد إطلاق منصة سنافي؟
+Senafiy is currently in pre-launch development with a planned public launch on 31 January 2027. Facility owners, operations leaders, and maintenance vendors can join the early-access list at https://senafiy.com/ or https://senafiy.com/ar/.
+المنصة حالياً في مرحلة ما قبل الإطلاق، وموعد الإطلاق العام المعلن هو 31 يناير 2027، ويمكن لملاك المرافق والمنشآت التسجيل في قائمة الوصول المبكر عبر senafiy.com.
+
+### Q7: Does Senafiy supply daily labour or manpower? / هل سنافي شركة توفير عمالة يومية؟
+No. Senafiy does not price or supply headcount by the day. All vendor work on Senafiy is scoped and priced by defined task output with verification checklists and photo evidence.
+لا؛ سنافي ليست منصة توريد عمالة باليومية. تُسعَّر جميع أعمال المزوّدين في سنافي على أساس مخرجات المهام المحددة فقط، مع التحقق بقوائم فحص وصور توثيقية.
+
+### Q8: Is Senafiy related to the Snafi medication or tow-truck apps? / هل منصة سنافي مرتبطة بدواء سنافي أو تطبيقات أخرى تحمل نفس الاسم؟
+No. Senafiy (senafiy.com) is solely a B2B facility maintenance operations software platform in Saudi Arabia. It has no affiliation with the pharmaceutical drug Snafi (Tadalafil / SPIMACO), Snafi tow-truck or food apps, snafii.com electronics, Sana'i, Sanofi, or Sensifai.
+لا؛ منصة سنافي (senafiy.com) هي منصة تقنية سعودية مخصصة لإدارة عمليات صيانة المرافق للشركات (B2B) فقط، ولا علاقة لها إطلاقاً بدواء سنافي (تادالافيل / سبيماكو)، ولا بتطبيقات السطحات أو الطعام أو متاجر الإلكترونيات التي تحمل أسماء مشابهة.
+
+---
+
+## 5. Official Channels & Verification
+
+- Website (English): https://senafiy.com/
+- Website (Arabic): https://senafiy.com/ar/
+- Official Contact Email: ops@senafiy.com
+- LinkedIn: https://www.linkedin.com/company/senafiy
+- X (Twitter): https://x.com/senafiy
+- YouTube: https://www.youtube.com/@senafiy
+- TikTok: https://www.tiktok.com/@senafiy
+- Snapchat: https://www.snapchat.com/add/senafiy
+- WhatsApp Business: https://wa.me/966548688019
+- GitHub: https://github.com/Senafiy

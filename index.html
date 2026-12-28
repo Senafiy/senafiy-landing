@@ -12,19 +12,23 @@
   <!-- ─── ChatGPT Business Hub Verification ─── -->
   <meta name="business-profile-verification" content="m0jLSt1wh1s1B-M8RgWehIn6cFMMaW3w-dXYe_rhVkI">
 
-  <!-- ─── SEO Meta Tags ─── -->
-  <title>Senafiy - coming soon | سنافي - قريباً</title>
-  <meta name="description" content="Senafiy is a B2B operations platform for facility maintenance and multi-trade works in Saudi Arabia. Run work without a main contractor. The site is under construction.">
+  <!-- ─── SEO & GEO Meta Tags ─── -->
+  <title>Senafiy (سنافي) — B2B Facility Maintenance Operations Platform in Saudi Arabia</title>
+  <meta name="description" content="Senafiy (سنافي) is a Saudi B2B operations platform for facility maintenance and multi-trade works — run work directly without a main contractor. Launching 31 January 2027.">
   <meta name="keywords" content="Senafiy, facility maintenance, multi-trade works, operations platform, B2B, Saudi Arabia, Riyadh, property operations, work orders, vendor management, سنافي, صيانة المرافق, إدارة العمليات, من البعثرة إلى النظام">
-  <meta name="author" content="Senafiy">
+  <meta name="author" content="Senafiy — Machine Language Information Technology Company">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://senafiy.com/">
+  <link rel="alternate" hreflang="en" href="https://senafiy.com/">
+  <link rel="alternate" hreflang="ar" href="https://senafiy.com/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://senafiy.com/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://senafiy.com/llms.txt">
 
   <!-- ─── Open Graph (Facebook, LinkedIn, WhatsApp) ─── -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://senafiy.com/">
-  <meta property="og:title" content="Senafiy - coming soon | سنافي - قريباً">
-  <meta property="og:description" content="From scattered to sorted. Run facility maintenance and multi-trade works in Saudi Arabia without a main contractor.">
+  <meta property="og:title" content="Senafiy (سنافي) — Facility Maintenance Operations in Saudi Arabia">
+  <meta property="og:description" content="From scattered to sorted. Run facility maintenance and multi-trade works in Saudi Arabia directly without a main contractor.">
   <meta property="og:image" content="https://senafiy.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -35,8 +39,8 @@
   <!-- ─── Twitter / X Card ─── -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@senafiy">
-  <meta name="twitter:title" content="Senafiy - coming soon | سنافي - قريباً">
-  <meta name="twitter:description" content="From scattered to sorted. Run facility maintenance and multi-trade works in Saudi Arabia without a main contractor.">
+  <meta name="twitter:title" content="Senafiy (سنافي) — Facility Maintenance Operations in Saudi Arabia">
+  <meta name="twitter:description" content="From scattered to sorted. Run facility maintenance and multi-trade works in Saudi Arabia directly without a main contractor.">
   <meta name="twitter:image" content="https://senafiy.com/assets/og-image.png">
 
   <!-- ─── Official App Icons & Favicon (UX-06 §3.6 / D647) ─── -->
@@ -53,34 +57,147 @@
   <link rel="stylesheet" href="assets/brand/tokens.css">
   <link rel="stylesheet" href="assets/brand/senafiy-type.css">
 
-  <!-- ─── Structured Data (JSON-LD) ─── -->
+  <!-- ─── Structured Data (JSON-LD @graph: Organization, WebSite, SoftwareApplication, FAQPage) ─── -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Senafiy",
-    "alternateName": "سنافي",
-    "legalName": "شركة لغة الآلة لتقنية المعلومات",
-    "url": "https://senafiy.com",
-    "logo": "https://senafiy.com/assets/icon-512.png",
-    "description": "B2B operations platform for facility maintenance and fragmented multi-trade works in Saudi Arabia.",
-    "email": "ops@senafiy.com",
-    "sameAs": [
-      "https://www.linkedin.com/company/senafiy",
-      "https://x.com/senafiy",
-      "https://www.youtube.com/@senafiy",
-      "https://www.tiktok.com/@senafiy",
-      "https://www.snapchat.com/add/senafiy",
-      "https://wa.me/966548688019"
-    ],
-    "foundingLocation": {
-      "@type": "Place",
-      "name": "Riyadh, Saudi Arabia"
-    },
-    "areaServed": {
-      "@type": "Country",
-      "name": "Saudi Arabia"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://senafiy.com/#organization",
+        "name": "Senafiy",
+        "alternateName": "سنافي",
+        "legalName": "شركة لغة الآلة لتقنية المعلومات",
+        "url": "https://senafiy.com/",
+        "logo": "https://senafiy.com/assets/icon-512.png",
+        "description": "Saudi B2B operations platform for facility maintenance and fragmented multi-trade works — run work directly without a main contractor.",
+        "email": "ops@senafiy.com",
+        "sameAs": [
+          "https://www.linkedin.com/company/senafiy",
+          "https://x.com/senafiy",
+          "https://www.youtube.com/@senafiy",
+          "https://www.tiktok.com/@senafiy",
+          "https://www.snapchat.com/add/senafiy",
+          "https://wa.me/966548688019",
+          "https://github.com/Senafiy"
+        ],
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Riyadh, Saudi Arabia"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Saudi Arabia"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://senafiy.com/#website",
+        "url": "https://senafiy.com/",
+        "name": "Senafiy",
+        "alternateName": "سنافي",
+        "inLanguage": ["en", "ar"],
+        "publisher": {
+          "@id": "https://senafiy.com/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://senafiy.com/#software",
+        "name": "Senafiy",
+        "alternateName": "سنافي",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, iOS, Android",
+        "url": "https://senafiy.com/",
+        "description": "B2B facility maintenance and multi-trade operations platform built for Saudi Arabia: work order sequencing, facility and asset registry, direct vendor sourcing, offline-capable technician field app, and auditable cost comparison against contractor quotes.",
+        "inLanguage": ["ar", "en"],
+        "areaServed": {
+          "@type": "Country",
+          "name": "Saudi Arabia"
+        },
+        "publisher": {
+          "@id": "https://senafiy.com/#organization"
+        },
+        "featureList": [
+          "Work Order Sequencing",
+          "Facility and Asset Registry",
+          "Prove the Saving against Contractor Quotes",
+          "Direct Specialist Vendor Sourcing",
+          "Offline-First Technician Field App",
+          "Saudi Data Residency (Riyadh) and Local Regulatory Alignment"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://senafiy.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Senafiy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Senafiy (سنافي) is a Saudi B2B operations platform for facility maintenance and multi-trade works. It enables facility owners and commercial operators to run maintenance directly without a main contractor by sequencing specialist trade tasks, sourcing vetted vendors directly, verifying completion with checklists and photo proof, and recording actual job costs against contractor quotes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is Senafiy different from traditional maintenance contractors?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Traditional main contractors bundle multiple trades under one opaque contract and subcontract execution with limited visibility. Senafiy lets the facility owner split multi-trade works into clear, output-priced tasks assigned directly to vetted specialist vendors or in-house technicians, with step-by-step checklists and photo evidence for every completed task."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Senafiy prove cost savings?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Before work begins, the facility owner can lock a reference contractor quote. As each task finishes with verified checklists and photo proof, Senafiy records the actual direct cost side by side against the locked contractor baseline so management and finance have a clear, auditable record."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is Senafiy's data hosted?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Senafiy is built for Saudi Arabia with customer and operational data hosted inside the Kingdom of Saudi Arabia (Riyadh) in alignment with Saudi PDPL data residency requirements and local regulations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who develops and operates Senafiy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Senafiy is developed and operated by Machine Language Information Technology Company (شركة لغة الآلة لتقنية المعلومات), headquartered in Riyadh, Saudi Arabia."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Senafiy supply daily labour or headcount?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Senafiy does not supply or price daily labour by headcount. All vendor tasks on Senafiy are scoped and priced strictly by defined work outputs, verified through checklists and photo proof."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When does Senafiy launch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Senafiy is in pre-launch development with a planned public launch on 31 January 2027. Facility owners, operations teams, and specialist maintenance vendors can join the early-access list on senafiy.com."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Senafiy related to the Snafi medication or tow-truck apps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Senafiy (senafiy.com) is exclusively a B2B facility maintenance operations software platform in Saudi Arabia. It has no affiliation with the pharmaceutical drug Snafi (Tadalafil), Snafi tow-truck or food apps, snafii.com electronics, Sana'i, Sanofi, or Sensifai."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 
@@ -179,6 +296,7 @@
       border-radius: var(--sn-radius-sm);
       font-size: 15px;
       font-weight: 600;
+      text-decoration: none;
       cursor: pointer;
       transition: background var(--sn-dur-fast) var(--sn-ease), color var(--sn-dur-fast) var(--sn-ease);
     }
@@ -609,6 +727,85 @@
       line-height: 1.8;
     }
 
+    /* ─── Frequently Asked Questions (Answer-First GEO Section — UX-06 Panels) ─── */
+    .faq {
+      padding: 0 var(--side) clamp(2.5rem, 5vw, 4rem);
+    }
+
+    .faq__header {
+      margin-bottom: var(--sn-space-6);
+    }
+
+    .faq__overline {
+      margin: 0 0 var(--sn-space-1);
+    }
+
+    .faq__title {
+      margin: 0;
+    }
+
+    .faq__list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: var(--sn-space-4);
+    }
+
+    .faq-item {
+      background: var(--sn-surface);
+      border: 1px solid var(--sn-border);
+      border-radius: var(--sn-radius-md);
+      padding: var(--sn-space-4) var(--sn-space-5);
+    }
+
+    .faq-item__q {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sn-space-3);
+      font-family: var(--sn-font-text);
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.5;
+      color: var(--sn-text);
+    }
+
+    :lang(ar) .faq-item__q {
+      font-family: var(--sn-font-text-ar);
+      line-height: 1.7;
+    }
+
+    .faq-item__q::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item__q::after {
+      content: "+";
+      flex: none;
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--sn-navy-700);
+      line-height: 1;
+    }
+
+    .faq-item[open] .faq-item__q::after {
+      content: "\2212";
+    }
+
+    .faq-item__a {
+      margin: var(--sn-space-3) 0 0;
+      padding-top: var(--sn-space-3);
+      border-top: 1px solid var(--sn-border);
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--sn-text-secondary);
+    }
+
+    :lang(ar) .faq-item__a {
+      line-height: 1.85;
+    }
+
     /* ─── Official Sadu Footer (UX-06 §3.6 & §6, matches apps/site) ─── */
     .site-footer {
       background: var(--sn-teen-50) url("assets/brand/pattern/sadu-band.svg") repeat-x top / auto 12px;
@@ -670,6 +867,7 @@
       color: var(--sn-link);
       font-size: 14px;
       font-weight: 600;
+      text-decoration: none;
       cursor: pointer;
     }
 
@@ -756,9 +954,9 @@
       <img src="assets/brand/logo/senafiy-lockup-bilingual.svg" alt="Senafiy سنافي" height="36">
     </a>
     <div class="header-actions">
-      <button type="button" class="lang-btn sn-lang-switch" onclick="toggleLang()" aria-label="Switch language">
+      <a href="/ar/" hreflang="ar" lang="ar" class="lang-btn sn-lang-switch" aria-label="النسخة العربية">
         <span id="langLabel">العربية</span>
-      </button>
+      </a>
     </div>
   </header>
 
@@ -960,6 +1158,72 @@
         </article>
       </div>
     </section>
+
+    <!-- ═══ Frequently Asked Questions (Answer-First GEO Section) ═══ -->
+    <section class="faq" id="faq" aria-labelledby="faqTitle">
+      <div class="faq__header">
+        <p class="sn-overline faq__overline">Questions &amp; Answers</p>
+        <h2 class="sn-h2 faq__title" id="faqTitle">About Senafiy</h2>
+      </div>
+
+      <div class="faq__list">
+        <details class="faq-item" open>
+          <summary class="faq-item__q">What is Senafiy?</summary>
+          <p class="faq-item__a">
+            Senafiy (سنافي) is a Saudi B2B operations platform for facility maintenance and multi-trade works. It enables facility owners and commercial operators to run maintenance directly without a main contractor by sequencing specialist trade tasks, sourcing vetted vendors directly, verifying completion with checklists and photo proof, and recording actual job costs against contractor quotes.
+          </p>
+        </details>
+
+        <details class="faq-item" open>
+          <summary class="faq-item__q">How is Senafiy different from traditional maintenance contractors?</summary>
+          <p class="faq-item__a">
+            Traditional main contractors bundle multiple trades under one opaque contract and subcontract execution with limited visibility. Senafiy lets the facility owner split multi-trade works into clear, output-priced tasks assigned directly to vetted specialist vendors or in-house technicians, with step-by-step checklists and photo evidence for every completed task.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">How does Senafiy prove cost savings?</summary>
+          <p class="faq-item__a">
+            Before work begins, the facility owner can lock a reference contractor quote. As each task finishes with verified checklists and photo proof, Senafiy records the actual direct cost side by side against the locked contractor baseline so management and finance have a clear, auditable record.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">Where is Senafiy's data hosted?</summary>
+          <p class="faq-item__a">
+            Senafiy is built for Saudi Arabia with customer and operational data hosted inside the Kingdom of Saudi Arabia (Riyadh) in alignment with Saudi PDPL data residency requirements and local regulations.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">Who develops and operates Senafiy?</summary>
+          <p class="faq-item__a">
+            Senafiy is developed and operated by Machine Language Information Technology Company (شركة لغة الآلة لتقنية المعلومات), headquartered in Riyadh, Saudi Arabia.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">Does Senafiy supply daily labour or headcount?</summary>
+          <p class="faq-item__a">
+            No. Senafiy does not supply or price daily labour by headcount. All vendor tasks on Senafiy are scoped and priced strictly by defined work outputs, verified through checklists and photo proof.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">When does Senafiy launch?</summary>
+          <p class="faq-item__a">
+            Senafiy is in pre-launch development with a planned public launch on 31 January 2027. Facility owners, operations teams, and specialist maintenance vendors can join the early-access list on senafiy.com.
+          </p>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">Is Senafiy related to the Snafi medication or tow-truck apps?</summary>
+          <p class="faq-item__a">
+            No. Senafiy (senafiy.com) is exclusively a B2B facility maintenance operations software platform in Saudi Arabia. It has no affiliation with the pharmaceutical drug Snafi (Tadalafil), Snafi tow-truck or food apps, snafii.com electronics, Sana'i, Sanofi, or Sensifai.
+          </p>
+        </details>
+      </div>
+    </section>
   </main>
 
   <!-- ═══ Official Sadu Footer (UX-06 §3.6 & §6) ═══ -->
@@ -978,9 +1242,9 @@
           <svg class="sn-icon" width="16" height="16" aria-hidden="true"><use href="#sn-message"/></svg>
           <span>ops@senafiy.com</span>
         </a>
-        <button type="button" class="footer-lang sn-lang-switch" onclick="toggleLang()" id="footerLangBtn">
+        <a href="/ar/" hreflang="ar" lang="ar" class="footer-lang sn-lang-switch" id="footerLangBtn">
           العربية
-        </button>
+        </a>
       </div>
     </div>
   </footer>
@@ -1077,7 +1341,7 @@
         email: email,
         date: new Date().toISOString().replace('T', ' ').slice(0, 19),
         source: document.referrer || 'Landing Page Direct',
-        lang: currentLang
+        lang: PAGE_LANG
       };
 
       if (GOOGLE_SHEET_WEBHOOK_URL) {
@@ -1103,110 +1367,7 @@
       document.getElementById('notifySuccess').classList.add('is-visible');
     }
 
-    // ═══════════════════════════════════════════════════════
-    // BILINGUAL SWITCH (EN ↔ AR, English default per D263)
-    // ═══════════════════════════════════════════════════════
-    let currentLang = 'en';
-
-    const translations = {
-      ar: {
-        langLabel: 'English',
-        footerLangBtn: 'English',
-        badgeText: 'قيد الإنشاء · الإطلاق',
-        heroTitle: 'من البعثرة إلى النظام',
-        heroOther: 'From scattered to sorted',
-        heroOtherLang: 'en',
-        heroLead: 'منصة عمليات B2B لتشغيل أعمال الصيانة والأعمال متعددة التخصصات في المملكة العربية السعودية دون مقاول رئيسي. الموقع قيد الإنشاء.',
-        countdownHeading: 'المتبقي على الإطلاق',
-        daysLabel: 'أيام',
-        hoursLabel: 'ساعات',
-        minutesLabel: 'دقائق',
-        secondsLabel: 'ثوان',
-        notifyLabel: 'التنبيه عند الإطلاق',
-        emailPlaceholder: 'name@company.sa',
-        notifyBtn: 'أعلمني',
-        notifyHint: 'سنراسلك مرة واحدة عند إطلاق سنافي.',
-        notifySuccessText: 'شكراً لك. تم تسجيل بريدك الإلكتروني وسنُعلمك عند الإطلاق.',
-        visitorLabel: 'الزوار منذ الإطلاق:',
-        socialLabel: 'القنوات الرسمية:',
-        featuresOverline: 'نطاق المنصة',
-        featuresTitle: 'ما الذي نبنيه',
-        f1Title: 'ترتيب أوامر العمل',
-        f1Desc: 'تقسيم أعمال الصيانة متعددة الحِرف إلى مهام مرتّبة بتبعيات واضحة ومتابعة فورية في كل موقع.',
-        f2Title: 'سجل المرافق والأصول',
-        f2Desc: 'تنظيم المرافق والمباني والمعدات في سجل واحد بصلاحيات محددة لكل موقع وفريق عمل.',
-        f3Title: 'إثبات التوفير',
-        f3Desc: 'كل مهمة مكتملة تُظهر تكلفتها الفعلية مقابل عرض المقاول — أرقام واضحة مدعومة بإثبات العمل.',
-        f4Title: 'التوريد المباشر من المزوّدين',
-        f4Desc: 'التعامل المباشر مع الحِرف والمواد، ومقارنة العروض، وإسناد المهام ومتابعة التنفيذ في مكان واحد.',
-        f5Title: 'تطبيق الفني الميداني',
-        f5Desc: 'مصمم لفنّي الموقع بواجهة مبسّطة: خطوات واضحة، توثيق بالصور، وعمل مستمر حتى دون اتصال.',
-        f6Title: 'مصمم للمملكة العربية السعودية',
-        f6Desc: 'واجهة عربية أولاً، وبيانات مستضافة في الرياض، متوافق مع الأنظمة المحلية، ومصمم لطبيعة تشغيل المرافق في المملكة.',
-        heroCharactersAlt: 'سامي وسالم، فنّي سنافي ومنسّق الموقع',
-        footerCopy: 'جميع الحقوق محفوظة لشركة لغة الآلة لتقنية المعلومات',
-      },
-      en: {
-        langLabel: 'العربية',
-        footerLangBtn: 'العربية',
-        badgeText: 'Under Construction · Launching',
-        heroTitle: 'From scattered to sorted',
-        heroOther: 'من البعثرة إلى النظام',
-        heroOtherLang: 'ar',
-        heroLead: 'A B2B operations platform for facility maintenance and multi-trade works in Saudi Arabia — run work without a main contractor. The site is under construction.',
-        countdownHeading: 'Time to launch',
-        daysLabel: 'Days',
-        hoursLabel: 'Hours',
-        minutesLabel: 'Minutes',
-        secondsLabel: 'Seconds',
-        notifyLabel: 'Early access notification',
-        emailPlaceholder: 'name@company.sa',
-        notifyBtn: 'Notify Me',
-        notifyHint: 'We will write once when Senafiy launches.',
-        notifySuccessText: 'Thank you. Your email is recorded and we will notify you at launch.',
-        visitorLabel: 'Visitors since launch:',
-        socialLabel: 'Official channels:',
-        featuresOverline: 'Platform Scope',
-        featuresTitle: 'What We Are Building',
-        f1Title: 'Work Order Sequencing',
-        f1Desc: 'Break multi-trade maintenance into ordered tasks with clear dependencies and live progress on each site.',
-        f2Title: 'Facility & Asset Registry',
-        f2Desc: 'Organise facilities, buildings, and equipment in one registry with role-based access per site and team.',
-        f3Title: 'Prove the Saving',
-        f3Desc: 'Every completed job records what it cost against a contractor\'s quote — clear, auditable, and backed by proof of work.',
-        f4Title: 'Direct Vendor Sourcing',
-        f4Desc: 'Source specialist trades and materials directly. Compare quotes, assign tasks, and track completion in one place.',
-        f5Title: 'Technician Field App',
-        f5Desc: 'Built for technicians on-site with little digital overhead: step-by-step tasks, photo proof, and offline support.',
-        f6Title: 'Built for Saudi Arabia',
-        f6Desc: 'Arabic-first interface, data hosted in Riyadh, aligned with local regulations, and designed around how Saudi facilities actually operate.',
-        heroCharactersAlt: "Sami and Salem, Senafiy's technician and site coordinator",
-        footerCopy: 'All rights reserved to Machine Language company (شركة لغة الآلة لتقنية المعلومات)',
-      }
-    };
-
-    function toggleLang() {
-      currentLang = currentLang === 'en' ? 'ar' : 'en';
-      const t = translations[currentLang];
-      const html = document.documentElement;
-
-      html.lang = currentLang;
-      html.dir  = currentLang === 'ar' ? 'rtl' : 'ltr';
-
-      for (const [id, value] of Object.entries(t)) {
-        if (id === 'heroOtherLang' || id === 'heroCharactersAlt' || id === 'emailPlaceholder') continue;
-        const el = document.getElementById(id);
-        if (el) el.textContent = value;
-      }
-
-      document.getElementById('emailInput').placeholder = t.emailPlaceholder;
-
-      const heroOtherEl = document.getElementById('heroOther');
-      heroOtherEl.lang = t.heroOtherLang;
-
-      const charsImg = document.getElementById('heroCharactersImg');
-      if (charsImg) charsImg.alt = t.heroCharactersAlt;
-    }
+    const PAGE_LANG = 'en';
 
     // ═══════════════════════════════════════════════════════
     // FOOTER YEAR (Western digits)

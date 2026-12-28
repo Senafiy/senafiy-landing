@@ -1,8 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://senafiy.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://senafiy.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://senafiy.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://senafiy.com/" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://senafiy.com/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://senafiy.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://senafiy.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://senafiy.com/" />
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
