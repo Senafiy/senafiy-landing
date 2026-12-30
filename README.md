@@ -45,6 +45,7 @@ Senafiy enables facility owners and commercial property operators (hospitality p
 - **TikTok:** https://www.tiktok.com/@senafiy
 - **Snapchat:** https://www.snapchat.com/add/senafiy
 - **WhatsApp Business:** https://wa.me/966548688019
+- **Substack Newsletter:** https://senafiy.substack.com
 
 ---
 

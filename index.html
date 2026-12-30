@@ -79,6 +79,7 @@
           "https://www.tiktok.com/@senafiy",
           "https://www.snapchat.com/add/senafiy",
           "https://wa.me/966548688019",
+          "https://senafiy.substack.com",
           "https://github.com/Senafiy"
         ],
         "foundingLocation": {
@@ -822,6 +823,102 @@
       gap: var(--sn-space-4) var(--sn-space-6);
     }
 
+    /* ─── Footer Newsletter Box (UX-06, zero third-party iframe/cookies) ─── */
+    .footer-newsletter {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sn-space-4) var(--sn-space-6);
+      padding-bottom: var(--sn-space-5);
+      margin-bottom: var(--sn-space-5);
+      border-bottom: 1px solid var(--sn-border);
+    }
+
+    .footer-newsletter__copy {
+      max-width: 480px;
+    }
+
+    .footer-newsletter__title {
+      margin: 0 0 4px;
+      font-family: var(--sn-font-display);
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--sn-navy-700);
+    }
+
+    .footer-newsletter__text {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--sn-text-secondary);
+    }
+
+    .footer-newsletter__form {
+      flex: 1 1 320px;
+      max-width: 440px;
+    }
+
+    .footer-newsletter__row {
+      display: flex;
+      gap: var(--sn-space-2);
+    }
+
+    .footer-newsletter__input {
+      flex: 1;
+      min-width: 0;
+      min-height: 44px;
+      padding: 0 14px;
+      background: var(--sn-surface);
+      border: 1px solid var(--sn-border-input);
+      border-radius: 6px;
+      font-family: var(--sn-font-body);
+      font-size: 14px;
+      color: var(--sn-text);
+      outline: none;
+      transition: border-color 140ms ease;
+    }
+
+    .footer-newsletter__input::placeholder {
+      color: var(--sn-text-muted);
+    }
+
+    .footer-newsletter__input:focus-visible {
+      border-color: var(--sn-focus);
+      box-shadow: 0 0 0 3px rgba(42, 114, 178, 0.25);
+    }
+
+    .footer-newsletter__btn {
+      flex: none;
+      min-height: 44px;
+      padding: 0 20px;
+      background: var(--sn-navy-700);
+      color: var(--sn-text-on-brand, #FFFFFF);
+      border: 0;
+      border-radius: 6px;
+      font-family: var(--sn-font-body);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 140ms ease;
+    }
+
+    .footer-newsletter__btn:hover {
+      background: var(--sn-navy-800);
+    }
+
+    .footer-newsletter__btn:focus-visible {
+      outline: 2px solid var(--sn-focus);
+      outline-offset: 2px;
+    }
+
+    .footer-newsletter__note {
+      margin: 6px 0 0;
+      font-size: 12px;
+      color: var(--sn-text-muted);
+    }
+
     .footer-brand {
       display: flex;
       align-items: center;
@@ -909,12 +1006,23 @@
         gap: var(--sn-space-2);
       }
 
-      .notify__form {
+      .notify__form,
+      .footer-newsletter__row {
         flex-direction: column;
       }
 
-      .notify__btn {
+      .notify__btn,
+      .footer-newsletter__btn {
         width: 100%;
+      }
+
+      .footer-newsletter {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .footer-newsletter__form {
+        max-width: none;
       }
 
       .channels-inner,
@@ -1228,6 +1336,40 @@
 
   <!-- ═══ Official Sadu Footer (UX-06 §3.6 & §6) ═══ -->
   <footer class="site-footer">
+    <div class="footer-newsletter">
+      <div class="footer-newsletter__copy">
+        <h2 class="footer-newsletter__title">Weekly newsletter — From scattered to sorted</h2>
+        <p class="footer-newsletter__text">
+          One practical note every Wednesday on running facility maintenance in Saudi Arabia.
+        </p>
+      </div>
+      <form
+        class="footer-newsletter__form"
+        action="https://senafiy.substack.com/subscribe"
+        method="get"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Subscribe to Senafiy weekly newsletter"
+      >
+        <div class="footer-newsletter__row">
+          <input
+            type="email"
+            name="email"
+            id="footerNewsletterEmail"
+            class="footer-newsletter__input"
+            placeholder="name@company.com"
+            autocomplete="email"
+            inputmode="email"
+            dir="ltr"
+            aria-label="Work email address"
+            required
+          >
+          <button type="submit" class="footer-newsletter__btn">Subscribe</button>
+        </div>
+        <p class="footer-newsletter__note">Hosted on Substack — free, no spam, unsubscribe any time.</p>
+      </form>
+    </div>
+
     <div class="footer-inner">
       <div class="footer-brand">
         <img src="assets/brand/logo/senafiy-mark.svg" alt="Senafiy" class="footer-brand__mark" height="28">
